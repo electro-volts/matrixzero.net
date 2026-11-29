@@ -645,7 +645,7 @@ $\geq$ Dacă $\large z=1$, atunci $\large Z_k=\cos{\LARGE\frac{2k\pi}{n}}+i\sin{
 
 **ECUAȚII BINOME**
 $\geq$ O ecuație de forma $\large Z^n=z_0$, unde $\large z_0\in\mathbb{C}$ și $\large n\in\mathbb{N},\,n\geq2$ se numește *ecuație binomă* cu necunoscuta $\large z$.
-
+<br>
 **FUNCȚII INJECTIVE**
 $\geq$ O funcție $\large f$ este *convexă* pe intervalul $\large I$ dacă și numai dacă $\large\forall x_1,x_2\in I,\,\forall t\in\bigl[0,1\bigr]$ avem    $\large f\bigl((1-t)x_1+tx_2\bigr)\leq(1-t)f(x_1)+tf(x_2)$.
 $\geq$ O funcție $\large f$ este *concavă* pe intervalul $\large I$ dacă și numai dacă $\large\forall x_1,x_2\in I,\,\forall t\in\bigl[0,1\bigr]$ avem    $\large f\bigl((1-t)x_1+tx_2\bigr)\geq(1-t)f(x_1)+tf(x_2)$.
