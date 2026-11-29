@@ -18,17 +18,32 @@
             fișiere markdown.</a>
         </p>
         <hr>
-        <br>
-        <a href="compendiu.pdf">Compendiul (v1.3.4)</a> și ultimele cinci
+        <a href="compendiu.pdf"><h3 style="display: inline;">Compendiul (v1.3.4)</h3></a> și ultimele cinci
         modificări realizate <b><i>sursei</i></b>, așa cum apar ele pe GitHub:
         <div id="recent-commits"></div>
         <script src="afis-commit.js"> //cod furnizat de Claude Sonnet 5 - medium
         </script>
-        <br>
-        <b><i>NOTĂ:</i></b> versiunea Compendiului (vx.y.z) funcționează după cum urmează: x 
-        se modifică la schimbări majore, y se modifică la modificări normale, z se modifică 
-        la corectări/adăugări mici
-        <br>
+        <hr>
+        <h3 style="display: inline;">Versiunea</h3> Compendiului poate fi citită astfel: 
+        <ul>
+            <li>
+                primul număr (a.0.0) indică versiunile principale, majore; acesta se modifică de obicei când o clasă devine integral 
+                inclusă în cadrul Compendiului sau când au loc modificări majore asupra documentului
+            </li>
+            <li>
+                al doilea număr (0.b.0) indică modificări de rutină, faptul că Compendiului are acum încă un capitol din materie 
+                cuprins în el; acesta se modifică cu câteva zile după ce am toate lecțiile dintr-un capitol
+            </li>
+            <li> 
+                al treilea număr (0.0.c) indică numărul de modificări mici, de obicei de natură gramaticală sau ortografică; acesta 
+                se modifică ori de câte ori o astfel de corectură este realizată
+            </li>
+            <li>
+                numărul de după eticheta -rc (0.0.0-rcd) indică numărul de lecții în plus față de ultima versiune fără această etichetă; 
+                spre exemplu, v1.3.5-rc2 are două lecții în plus față de v1.3.4; această etichetare își propune să contorizeze 
+                eficient actualizările frecvente (și relevante) ale Compendiului fără a crește al doilea număr prea mult
+            </li>
+        </ul> 
         <hr>
         <a href="index.html"><i>Înapoi la pagina principală</i></a>
         </main>
