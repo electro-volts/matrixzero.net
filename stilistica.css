@@ -114,7 +114,7 @@ details[open] summary {
     margin: 0 auto;
     border: none;
     border-radius: 4px;
-    filter: drop-shadow(0 0 48px #b6ff00)
+    filter: drop-shadow(0 0 48px #b4ff00)
             drop-shadow(0 0 10px #7fab13);
 }
 @media (max-width: 680px) {
