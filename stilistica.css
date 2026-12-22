@@ -84,3 +84,58 @@ summary + * {
 details[open] summary {
     margin-bottom: 0em;
 }
+.content table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    margin: 0 0 18px 0;
+}
+.content td {
+    padding: 0;
+    vertical-align: middle;
+}
+.content td:first-child {
+    padding-right: 18px;
+    word-wrap: break-word;
+    overflow-wrap: anywhere;
+}
+.content td:last-child {
+    width: clamp(160px, 19vw, 250px);
+    padding-left: 10px;
+    text-align: center;
+}
+.content td img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 210px;
+    object-fit: contain;
+    margin: 0 auto;
+    border: none;
+    border-radius: 4px;
+    filter: drop-shadow(0 0 48px #b6ff00)
+            drop-shadow(0 0 10px #7fab13);
+}
+@media (max-width: 680px) {
+    .content table,
+    .content tbody,
+    .content tr,
+    .content td {
+        display: block;
+        width: 100%;
+    }
+    .content td:first-child {
+        padding-right: 0;
+    }
+    .content td:last-child {
+        width: 100%;
+        padding-left: 0;
+        margin-top: 12px;
+        text-align: center;
+    }
+    .content td img {
+        max-height: none;
+        margin: 0 auto;
+    }
+}
