@@ -24,7 +24,7 @@ $a^n-b^n=(a-b)(a^{n-1}+a^{n-2}\cdot b+a^{n-3}\cdot b^2+...+b^{n-1}),\,(\forall)n
 $a^{2k+1}+b^{2k+1}=(a+b)(a^{2k}-a^{2k-1}\cdot b+a^{2k-2}\cdot b^2-...+b^{2k}),\,(\forall)k\in\mathbb{N^*}$
 
 **ORDONAREA NUMERELOR REALE**
-$a<b\,|\cdot c\implies\begin{cases}c>0\implies ac<bc\\c<0\implies ac>bc\end{cases}$
+$a<b\,|\cdot c\Longrightarrow\begin{cases}c>0\Longrightarrow ac<bc\\c<0\Longrightarrow ac>bc\end{cases}$
 $$m_a=\frac{a_1+a_2+...+a_n}n;\,\,m_h=\frac n{\large\frac{1}{a_1}+\frac{1}{a_2}+...+\frac{1}{a_n}};\,\,m_g=\sqrt[\Large n]{a_1\cdot a_2\cdot...\cdot a_n}$$
 $\geq$ Mediile sunt, de la stânga la dreapta: media *aritmetică*, media *armonică* și media
 *geometrică*. Pentru $n=2,\,m_h\leq m_g\leq m_a,\,\forall x,\,y>0$.
@@ -155,33 +155,33 @@ $\geq$ Spunem că numerele reale $x_1,x_2,...,x_n$ se află în progresie geomet
 $\geq$ Suma primilor $n$ termeni ai unei progresii geometrice poate fi calculată folosind următoarea formulă:$$S_n=b_1\cdot\frac{q^n-1}{q-1},\,q\neq1\,\text{ sau }\,S_n=b_1\cdot n,\,q=1$$
 
 **PROPRIETĂȚILE GENERALE ALE FUNCȚIILOR**
-$\geq$ Amintim notația și definiția unei funcții: $f:A\rightarrow B\implies\forall x\in A\,\,\exists f(x)\in B$, unde $A$ se numește domeniu de definiție și $B$ codomeniu sau *domeniu de valori*. *Graficul* funcției $f$ reprezintă mulțimea $G_f=\left\{(x,(f(x))\,\middle|\,x\in A\right\}$. Dacă punctul $(x,y)\in G_f$, atunci $f(x)=y$. Numărul de funcții $f:A\rightarrow B$ este $(\text{card B})^{\text{card A}}$.
+$\geq$ Amintim notația și definiția unei funcții: $f:A\rightarrow B\Longrightarrow\forall x\in A\,\,\exists f(x)\in B$, unde $A$ se numește domeniu de definiție și $B$ codomeniu sau *domeniu de valori*. *Graficul* funcției $f$ reprezintă mulțimea $G_f=\left\{(x,(f(x))\,\middle|\,x\in A\right\}$. Dacă punctul $(x,y)\in G_f$, atunci $f(x)=y$. Numărul de funcții $f:A\rightarrow B$ este $(\text{card B})^{\text{card A}}$.
 $\geq$ Funcția $g:A\rightarrow\mathbb{R},\,g(x)=f(x)\,\,\forall x\in A$ se numește *restricție* a funcției $f$ și se notează $f|_A$. Funcția $f$ se numește *prelungire* a funcției $g$.
 $\geq$ Fie *funcția numerică* $f:D\rightarrow\mathbb{R},\,D\subset\mathbb{R}$ și $A\subseteq D$: dacă $A\subset D,\,f(A)=\left\{f(x)\,\middle|\,x\in A\right\}$ se numește *imaginea* mulțimii $A$ prin $f$; dacă $A=D,\,Im\,f=\left\{f(x)\,\middle|\,x\in D\right\}$ se numește *imaginea* funcției $f$.
 $\geq$ Spunem că o funcție $f:D\rightarrow\mathbb{R}$ este *mărginită* dacă $Im\,f\subset[a,b],\,a,b\in\mathbb{R}$. ***Observație:*** o funcție trebuie să aibă ambele margini pentru a fi mărginită.
 
 **FUNCȚIA DE GRADUL I**
 $\geq$ Funcția $f:\mathbb{R}\rightarrow\mathbb{R},\,f(x)=ax+b$, unde $a,b\in\mathbb{R}$ se numește *funcție  afină*. Dacă $a\neq 0$, atunci funcția $f$ se numește *funcție de gradul I*. Dacă $a=0$, atunci $f:\mathbb{R}\rightarrow\mathbb{R},\,f(x)=b\in\mathbb{R}$ se numește *funcție constantă*. ***Observație:*** graficul funcției afine (constantă sau de gradul I) este o dreaptă.
-$\geq$ O mulțime $D\subseteq\mathbb{R}$ se numește *simetrică față de origine* dacă $\forall x\in D\implies -x\in D$.
+$\geq$ O mulțime $D\subseteq\mathbb{R}$ se numește *simetrică față de origine* dacă $\forall x\in D\Longrightarrow -x\in D$.
 $\geq$ Fie $D\subseteq\mathbb{R}$ o mulțime simetrică față de origine. Spunem că o funcție $f:D\rightarrow\mathbb{R}$ este funcție *pară* dacă $f(x)=f(-x),\,\forall x\in D$ sau funcție *impară* dacă $f(-x)=-f(x),\forall x\in D$.  
 $\geq$ Două puncte $A$ și $B$ sunt simetrice față de un punct $M$ dacă are loc relația $MA\equiv MB,\,M\in(AB)$. Două puncte $A$ și $B$ sunt simetrice față de o dreaptă $d$ dacă $AB\perp d,\,AB\cap d=\left\{M\right\}$ și $MA\equiv MB$.
 $\geq$ Spunem că graficul funcției $f$ este *simetric* față de dreapta de ecuație $x=a$ dacă $f(a-x)=f(a+x),\,\forall x\in D$, unde dreapta $x=a$ se numește *axă de simetrie*. ***Observație:*** $f:D\rightarrow\mathbb{R}\text{ funcție pară}\Longleftrightarrow\begin{aligned}[t]&f(-x)=f(x),\,\forall x\in D\\ &f(0-x)=f(0+x),\,x\in D\\ &\text{dreapta x=0 (axa Oy) axă de simetrie.}\end{aligned}$
 $\geq$ Spunem că graficul funcției $f$ este simetric față de punctul $P(a,b)$ dacă $f(a-x)+f(a+x)=2b,\,\forall x\in D$. Punctul $P$ se numește *centru de simetrie*. ***Observație:*** $f:D\rightarrow\mathbb{R}\text{ funcție impară}\Longleftrightarrow\begin{aligned}[t]&f(-x)=-f(x),\,\forall x\in D\\ &f(-x)+f(x)=0\\ &\frac{f(0-x)+f(0+x)}{2}=0\\ &O(0,0)\text{ centru de simetrie.}\end{aligned}$
 $\geq$ Fie $f:D\rightarrow\mathbb{R},\,D\subset\mathbb{R}$ (funcție numerică). Spunem că funcția $f$ este:
-1) *strict crescătoare* pe $D$ dacă $\forall x_1,x_2\in D,\,x_1<x_2\implies f(x_1)<f(x_2)$
-2) *strict descrescătoare* pe $D$ dacă $\forall x_1,x_2\in D,\,x_1<x_2\implies f(x_1)>f(x_2)$
+1) *strict crescătoare* pe $D$ dacă $\forall x_1,x_2\in D,\,x_1<x_2\Longrightarrow f(x_1)<f(x_2)$
+2) *strict descrescătoare* pe $D$ dacă $\forall x_1,x_2\in D,\,x_1<x_2\Longrightarrow f(x_1)>f(x_2)$
 3) *strict monotonă* pe $D$ dacă este strict crescătoare sau strict descrescătoare
-4) *crescătoare* $(\nearrow)$ pe $D$ dacă $\forall x_1,x_2\in D,\,x_1<x_2\implies f(x_1)\leq f(x_2)$
-5) *descrescătoare* $(\searrow)$ pe $D$ dacă $\forall x_1,x_2\in D,\,x_1<x_2\implies f(x_1)\geq f(x_2)$
+4) *crescătoare* $(\nearrow)$ pe $D$ dacă $\forall x_1,x_2\in D,\,x_1<x_2\Longrightarrow f(x_1)\leq f(x_2)$
+5) *descrescătoare* $(\searrow)$ pe $D$ dacă $\forall x_1,x_2\in D,\,x_1<x_2\Longrightarrow f(x_1)\geq f(x_2)$
 6) *monotonă* pe $D$ dacă este crescătoare sau descrescătoare
 
 $\geq$ $\text{Fie }x_1,x_2\in\mathbb{R},\,x_1<x_2$
 $f(x_1)-f(x_2)=x_1^2-x_2^2=(x_1-x_2)(x_1+x_2)$
-$\text{dacă }x_1,x_2\in[0,+\infty)\implies\begin{aligned}[t]&f(x_1)-f(x_2)<0\\ &f(x_1)<f(x_2)\\ &f\text{ strict }\nearrow\text{ pe }[0,+\infty)\end{aligned}$
-$\text{dacă }x_1,x_2\in(-\infty,0)\implies\begin{aligned}[t]&f(x_1)-f(x_2)>0\\ &f(x_1)>f(x_2)\\ &f\text{ strict }\searrow\text{ pe }(-\infty,0),\end{aligned}$ 
+$\text{dacă }x_1,x_2\in[0,+\infty)\Longrightarrow\begin{aligned}[t]&f(x_1)-f(x_2)<0\\ &f(x_1)<f(x_2)\\ &f\text{ strict }\nearrow\text{ pe }[0,+\infty)\end{aligned}$
+$\text{dacă }x_1,x_2\in(-\infty,0)\Longrightarrow\begin{aligned}[t]&f(x_1)-f(x_2)>0\\ &f(x_1)>f(x_2)\\ &f\text{ strict }\searrow\text{ pe }(-\infty,0),\end{aligned}$ 
 unde $[0,+\infty)$ și $(-\infty,0]$ se numesc *intervale de monotonie*.
 $\geq$ Se definesc următoarele funcții: $\max(a,b)\left\{\begin{aligned} &a,\,a\geq b \\ &b,\,a<b \end{aligned}\right.$ , și $\min(a,b)\left\{\begin{aligned}a,\,a\leq b\\ b,\,a>b\end{aligned}\right.$.
-$\geq$ Dacă o funcție este monotonă pe o mulțime atunci ea are aceeași monotonie pe orice submulțime a mulțimii date: $\begin{aligned}&f:D\rightarrow\mathbb{R},\,D\subseteq\mathbb{R}\\ &\text{presupunem }f\text{ strict }\nearrow\text{ pe }D\Longleftrightarrow\forall x_1,x_2\in D,\,x_1<x_2\implies f(x_1)<f(x_2)\\ &A\subset D\,\,\,\text{fie }x_1,x_2\in A,\,x_1<x_2\implies x_1,x_2\in D\implies f(x_1)<f(x_2).\end{aligned}$ 
+$\geq$ Dacă o funcție este monotonă pe o mulțime atunci ea are aceeași monotonie pe orice submulțime a mulțimii date: $\begin{aligned}&f:D\rightarrow\mathbb{R},\,D\subseteq\mathbb{R}\\ &\text{presupunem }f\text{ strict }\nearrow\text{ pe }D\Longleftrightarrow\forall x_1,x_2\in D,\,x_1<x_2\Longrightarrow f(x_1)<f(x_2)\\ &A\subset D\,\,\,\text{fie }x_1,x_2\in A,\,x_1<x_2\Longrightarrow x_1,x_2\in D\Longrightarrow f(x_1)<f(x_2).\end{aligned}$ 
 Reciproca afirmației anterioare este, în general, ***falsă***.
 $\geq$ Dacă funcția $f:\mathbb{R}\rightarrow\mathbb{R},\,f(x)=\begin{cases} f_1(x),x\leq a \\ f_2(x),\,x>a\end{cases}$ este strict $\nearrow$ pe $(-\infty,a]$ și pe $(a,+\infty)$ trebuie să aibă loc și relația $f_1(a)\leq f_2(a)$ astfel încât $f$ să fie strict $\nearrow$ pe $\mathbb{R}$. Analog, dacă $f$ este strict $\searrow$ pe $(-\infty,a]$ și pe $(a,+\infty)$ trebuie să aibă loc și relația $f_1(a)\geq f_2(a)$ astfel încât $f$ să fie strict $\searrow$ pe $\mathbb{R}$.
 $\geq$ Fie $f:D\rightarrow\mathbb{R},\,D\subset\mathbb{R}$. Spunem că $f$ este periodică dacă $\exists T\in\mathbb{R},\,T\neq 0$ cu proprietatea $f(x+T)=f(x),\,\forall x\in D$. Numărul real $T\neq 0$ se numește *perioadă* a funcției $f$. ***Observație:*** dacă o funcție are o perioadă atunci ea are o infinitate de perioade: $f(x+kT)=f(x),\,\forall x\in D,\,\forall k\in\mathbb{Z}^*$.
@@ -191,17 +191,17 @@ $\geq$ Fie funcțiile $f,g:D\rightarrow\mathbb{R},\,D\subset\mathbb{R}\text{ (nu
 2) produsul: $f\cdot g:D\rightarrow\mathbb{R},\,(f\cdot g)(x)=f(x)\cdot g(x),\,\forall x\in D$, unde $(f\cdot g)(x)$ reprezintă *funcția produs*
 3) împărțirea: ${\large\frac fg}:D_1\rightarrow\mathbb{R},\,\left({\large\frac fg}\right)(x)={\large\frac{f(x)}{g(x)}},\,\forall x\in D$, unde $\left({\large\frac fg}\right)(x)$ reprezintă *funcția cât* și $D_1=\left\{x\in D\,\middle|\,g(x)\neq 0\right\}$
 
-$\geq$ Dacă  $f:A\rightarrow B,\,g:B\rightarrow C$ prin *compunerea* funcțiilor $g$ și $f$ înțelegem funcția notată $g\circ f$ cu proprietățile: $\begin{aligned}[t] &g\circ f:A\rightarrow C \\ &(g\circ f)(x)=g(f(x)),\,\forall x\in A.\end{aligned}$ ***Observații:*** $g\circ f$ are sens $\Longleftrightarrow$ domeniul de definiție al lui $g$ coincide cu codomeniul lui $f$; suma a două funcții strict crescătoare/descrescătoare este o funcție strict crescătoare/descrescătoare; compunerea a două funcții de aceeași monotonie este o funcție strict crescătoare; compunerea a două funcții de monotonii diferite este o funcție strict descrescătoare. În general, compunerea funcțiilor ***nu*** este comutativă. Compunerea funcțiilor este, în schimb, asociativă: $A\overset{f}\longrightarrow B\overset{g}\longrightarrow C\overset{h}\longrightarrow D\implies\begin{aligned} &h\circ(g\circ f):A\rightarrow D \\ &(h\circ g)\circ f:A\rightarrow D.\end{aligned}$
+$\geq$ Dacă  $f:A\rightarrow B,\,g:B\rightarrow C$ prin *compunerea* funcțiilor $g$ și $f$ înțelegem funcția notată $g\circ f$ cu proprietățile: $\begin{aligned}[t] &g\circ f:A\rightarrow C \\ &(g\circ f)(x)=g(f(x)),\,\forall x\in A.\end{aligned}$ ***Observații:*** $g\circ f$ are sens $\Longleftrightarrow$ domeniul de definiție al lui $g$ coincide cu codomeniul lui $f$; suma a două funcții strict crescătoare/descrescătoare este o funcție strict crescătoare/descrescătoare; compunerea a două funcții de aceeași monotonie este o funcție strict crescătoare; compunerea a două funcții de monotonii diferite este o funcție strict descrescătoare. În general, compunerea funcțiilor ***nu*** este comutativă. Compunerea funcțiilor este, în schimb, asociativă: $A\overset{f}\longrightarrow B\overset{g}\longrightarrow C\overset{h}\longrightarrow D\Longrightarrow\begin{aligned} &h\circ(g\circ f):A\rightarrow D \\ &(h\circ g)\circ f:A\rightarrow D.\end{aligned}$
 Altfel spus, $(h\circ g)\circ f=h\circ(g\circ f)$.
-$\geq$ Funcția $1_A:A\rightarrow A,\,1_A(x)=x,\,\forall x\in A$ se numește *funcția identică* a mulțimii $A$: $\begin{aligned}&1_{\mathbb{N}}:\mathbb{N}\rightarrow\mathbb{N},\,1_{\mathbb{N}}(n)=n,\,\forall n\in\mathbb N \\ &A\overset{1_A}\longrightarrow A\overset{f}\longrightarrow B \\ &(f\circ 1_A)(x)=f(1_A(x))=f(x)\implies f\circ 1_A=f\,\,\text{ element neutru la dreapta} \\ &A\overset{f}\longrightarrow B\overset{1_B}\longrightarrow B \\ &(1_B\circ f)(x)=1_B(f(x))=f(x)\implies1_B\circ f=f\,\,\text{ element neutru la stânga}\end{aligned}$
+$\geq$ Funcția $1_A:A\rightarrow A,\,1_A(x)=x,\,\forall x\in A$ se numește *funcția identică* a mulțimii $A$: $\begin{aligned}&1_{\mathbb{N}}:\mathbb{N}\rightarrow\mathbb{N},\,1_{\mathbb{N}}(n)=n,\,\forall n\in\mathbb N \\ &A\overset{1_A}\longrightarrow A\overset{f}\longrightarrow B \\ &(f\circ 1_A)(x)=f(1_A(x))=f(x)\Longrightarrow f\circ 1_A=f\,\,\text{ element neutru la dreapta} \\ &A\overset{f}\longrightarrow B\overset{1_B}\longrightarrow B \\ &(1_B\circ f)(x)=1_B(f(x))=f(x)\Longrightarrow1_B\circ f=f\,\,\text{ element neutru la stânga}\end{aligned}$
 
 **FUNCȚIA DE GRADUL II**
 $\geq$ O ecuație de forma $ax^2+bx+c=0\,\,(1)$ unde $a,b,c\in\mathbb{R},\,a\neq 0$ se numește *ecuație de gradul al doilea*. Numerele reale $a,b,c$ se numesc *coeficienți* ai ecuației, iar $x$ se numește *necunoscută*.
 $\geq$ Prin *soluție* a ecuației $(1)$ înțelegem un număr real $\alpha$ cu proprietatea $a\alpha^2+b\alpha+c=0$.
 $\geq$ *Rezolvarea* ecuației de gradul II presupune aflarea *rădăcinilor* $x_1,x_2$ folosind formula $x_{1,2}={\large\frac{-b\pm\sqrt{\Delta}}{2a}}$, unde $\Delta$ se numește *discriminant* și are formula $\Delta=b^2-4ac$. În funcție de semnul lui delta ($\Delta$), soluțiile oricărei ecuații aparțin unuia dintre următoarele trei cazuri:
-1) două soluții reale: $\Delta>0\implies x_1,x_2\in\mathbb{R},\,x_1\neq x_2$
-2) o soluție reală/două soluții reale identice: $\Delta=0\implies x_1,x_2\in\mathbb{R},\,x_1=x_2=-{\large\frac b{2a}}$
-3) nicio soluție reală: $\Delta<0\implies x_1,x_2\notin\mathbb{R}$
+1) două soluții reale: $\Delta>0\Longrightarrow x_1,x_2\in\mathbb{R},\,x_1\neq x_2$
+2) o soluție reală/două soluții reale identice: $\Delta=0\Longrightarrow x_1,x_2\in\mathbb{R},\,x_1=x_2=-{\large\frac b{2a}}$
+3) nicio soluție reală: $\Delta<0\Longrightarrow x_1,x_2\notin\mathbb{R}$
 
 $\geq$ Dacă $x_1,x_2$ sunt rădăcinile (soluțiile) ecuației $(1)$ atunci au loc următoarele relații (cunoscute și ca *relațiile lui Viete*): $S=x_1+x_2=-{\large\frac ba},\,P=x_1\cdot x_2={\large\frac ca}$. Dacă $x_1,x_2\in\mathbb{R}$ și $S=x_1+x_2,\,P=x_1x_2$ atunci ecuația $x^2-Sx+P=0$ are ca soluții reale pe $x_1$ și $x_2$. ***Observații:*** $x_1^2+x_2^2=S^2-2P,\,x_1^3+x_2^3=S(S^2-3P)$. 
 $\geq$ O expresie de forma $ax^2+bx+c,\,a,b,c\in\mathbb{R},\,a\neq 0$ se numește *trinom de gradul al doilea*. Dacă $a,b,c\in\mathbb{R},\,a\neq 0$ și $x_1,x_2\in\mathbb{R}$ sunt rădăcinile ecuației $ax^2+bx+c=0$ atunci $ax^2+bx+c=a(x-x_1)(x-x_2)$.
@@ -211,21 +211,21 @@ $\geq$ Fie $f:\mathbb{R}\rightarrow\mathbb{R},\,f(x)=ax^2+bx+c,\,a,b,c\in\mathbb
 1) dacă $a>0$ atunci funcția $f$ are minim $x_{min}=-{\large\frac b{2a}}$ este punctul minim și $f(x)_{min}=-{\large\frac\Delta{4a}}$ este valoarea minimă a funcției
 2) dacă $a<0$ atunci funcția $f$ are maxim, $x_{max}=-{\large\frac b{2a}}$ este punctul de maxim și $f(x)_{max}=-{\large\frac\Delta{4a}}$ este valoarea maximă a funcției
 
-***Observații:*** $\begin{aligned}[t]&a>0\implies f(x)_{min}=-\frac \Delta{4a}\implies Im\,f=\left[-\frac \Delta{4a},+\infty\right) \\ &a<0\implies f(x)_{max}=-\frac \Delta{4a}\implies Im\,f=\left(-\infty,-\frac \Delta{4a}\right] \\ &x=-\frac b{2a}\text{ este axa de simetrie a }G_f\end{aligned}$
+***Observații:*** $\begin{aligned}[t]&a>0\Longrightarrow f(x)_{min}=-\frac \Delta{4a}\Longrightarrow Im\,f=\left[-\frac \Delta{4a},+\infty\right) \\ &a<0\Longrightarrow f(x)_{max}=-\frac \Delta{4a}\Longrightarrow Im\,f=\left(-\infty,-\frac \Delta{4a}\right] \\ &x=-\frac b{2a}\text{ este axa de simetrie a }G_f\end{aligned}$
 $\geq$ Graficul funcției de gradul al doilea este o curbă numită *parabolă*. Punctul $V\left(-{\large\frac b{2a}},-{\large\frac \Delta{4a}}\right)$ se numește *vârful* parabolei. Graficul se intersectează ***tot timpul*** cu axa $Oy$ în punctul de coordonate $(0,f(0))$, iar intersecția cu axa $Ox$ acceptă ***trei cazuri:***
-1) $\Delta<0:$ ecuația nu are soluții în $\mathbb{R}\implies G_f\cap Ox=\varnothing$
-2) $\Delta=0:$ $x_1=x_2=-{\large\frac b{2a}}\implies G_f\cap Ox=V\left(-{\large\frac b{2a}},0\right)$, axa $Ox$ este ***tangentă*** la parabolă
-3) $\Delta>0:$ $x_{1,2}={\large\frac{-b\pm\sqrt{\Delta}}{2a}},\,x_1\neq x_2\implies G_f\cap Ox=\left\{A(x_1,0),\,B(x_2,0)\right\}$ 
+1) $\Delta<0:$ ecuația nu are soluții în $\mathbb{R}\Longrightarrow G_f\cap Ox=\varnothing$
+2) $\Delta=0:$ $x_1=x_2=-{\large\frac b{2a}}\Longrightarrow G_f\cap Ox=V\left(-{\large\frac b{2a}},0\right)$, axa $Ox$ este ***tangentă*** la parabolă
+3) $\Delta>0:$ $x_{1,2}={\large\frac{-b\pm\sqrt{\Delta}}{2a}},\,x_1\neq x_2\Longrightarrow G_f\cap Ox=\left\{A(x_1,0),\,B(x_2,0)\right\}$ 
 
 ***Observație:*** calculăm imaginile unor valori de o parte și de alta a vârfului pentru a desena parabola cât mai exact.
 $\geq$ Dacă $a>0$ atunci funcția $f$ este strict descrescătoare pe $\left(-\infty,-{\large\frac b{2a}}\right]$ și strict crescătoare pe $\left[-{\large\frac b{2a}},\,+\infty\right)$. Dacă $a<0$ atunci funcția $f$ este strict crescătoare pe $\left(-\infty,-{\large\frac b{2a}}\right]$ și strict descrescătoare pe $\left[-{\large\frac b{2a}},+\infty\right)$. ***Observație:*** $f$ (orice funcție de gradul II) nu este monotonă pe $\mathbb{R}$.
 $\geq$ *A stabili semnul funcției $f$* înseamnă a determina intervalele pe care funcția este positivă sau negativă. Intervalele acestea sunt dependente de semnul lui $\Delta$  și al lui $a$ după cum urmează:
-1) $\Delta<0$: $\begin{aligned}[t] &a>0\implies f(x)>0,\,\forall x\in\mathbb{R} \\ &a<0\implies f(x)<0,\,\forall x\in\mathbb{R} \end{aligned}$
-2) $\Delta=0$: $\begin{aligned}[t] &a>0\implies f(x)\geq 0,\,\forall x\in\mathbb{R} \\ &a<0\implies f(x)\leq 0,\,\forall x\in\mathbb{R} \end{aligned}$
-3) $\Delta>0$: $\begin{aligned}[t] &x\in(-\infty,x_1)\cup(x_2,+\infty) \\ &a>0\implies f(x)>0 \\ &a<0\implies f(x)<0\end{aligned}$
+1) $\Delta<0$: $\begin{aligned}[t] &a>0\Longrightarrow f(x)>0,\,\forall x\in\mathbb{R} \\ &a<0\Longrightarrow f(x)<0,\,\forall x\in\mathbb{R} \end{aligned}$
+2) $\Delta=0$: $\begin{aligned}[t] &a>0\Longrightarrow f(x)\geq 0,\,\forall x\in\mathbb{R} \\ &a<0\Longrightarrow f(x)\leq 0,\,\forall x\in\mathbb{R} \end{aligned}$
+3) $\Delta>0$: $\begin{aligned}[t] &x\in(-\infty,x_1)\cup(x_2,+\infty) \\ &a>0\Longrightarrow f(x)>0 \\ &a<0\Longrightarrow f(x)<0\end{aligned}$
 
-$\geq$ Semnul unei funcții de gradul I urmează următoarele reguli: $\begin{aligned}[t] &x\in\left(-\infty,-\frac ba\right)\implies f(x)\text{ are semnul opus lui }a \\ &x\in\left(-\frac ba,+\infty\right)\implies f(x)\text{ are semnul lui }a \\ &x=-\frac ba\implies f(x)=0\end{aligned}$
-$\geq$ În funcție de semnul lui $S$ și $P$ menționate anterior în cadrul relațiilor lui Viete putem stabili câteva relații între rădăcinile $x_1$ și $x_2$ ale unei ecuații de gradul II:$\begin{aligned}[t] &S>0,\,P>0\implies x_1<0,\,x_2>0 \\ &S<0,\,P>0\implies x_1<0,\,x_2<0 \\ &S>0,\,P<0\implies x_1<0,\,x_2>0,\,|x_2|>|x_1| \\ &S<0,\,P<0\implies x_1<0,\,x_2>0,\,|x_1|>|x_2|\end{aligned}$
+$\geq$ Semnul unei funcții de gradul I urmează următoarele reguli: $\begin{aligned}[t] &x\in\left(-\infty,-\frac ba\right)\Longrightarrow f(x)\text{ are semnul opus lui }a \\ &x\in\left(-\frac ba,+\infty\right)\Longrightarrow f(x)\text{ are semnul lui }a \\ &x=-\frac ba\Longrightarrow f(x)=0\end{aligned}$
+$\geq$ În funcție de semnul lui $S$ și $P$ menționate anterior în cadrul relațiilor lui Viete putem stabili câteva relații între rădăcinile $x_1$ și $x_2$ ale unei ecuații de gradul II:$\begin{aligned}[t] &S>0,\,P>0\Longrightarrow x_1<0,\,x_2>0 \\ &S<0,\,P>0\Longrightarrow x_1<0,\,x_2<0 \\ &S>0,\,P<0\Longrightarrow x_1<0,\,x_2>0,\,|x_2|>|x_1| \\ &S<0,\,P<0\Longrightarrow x_1<0,\,x_2>0,\,|x_1|>|x_2|\end{aligned}$
 
 **REZOLVAREA UNOR SISTEME DE DOUĂ ECUAȚII CU DOUĂ NECUNOSCUTE**
 **sisteme formate dintr-o ecuație de gradul I și una de gradul II:** din ecuația de gradul I exprimăm o necunoscută în funcție de cealaltă, înlocuim în a doua ecuație
@@ -233,7 +233,7 @@ $\geq$ Prin *soluția unui sistem* înțelegem o pereche $(x_0,y_0)\in\mathbb{R}
 **sisteme omogene:**
 $\geq$ O ecuație de forma $ax^2+bxy+cy^2=d,\,a,b,c,d\in\mathbb{R}$ se numește *ecuație omogenă* de gradul al doilea cu necunoscutele $x$ și $y$. Un sistem format din două ecuații omogene se numește *sistem omogen*. Forma lui generală arată astfel: $(1)\begin{cases} ax^2+bxy+cy^2=d \\ mx^2+nxy+py^2=q\end{cases}$. Soluția sistemului $(1)$ este o pereche $(x_0,y_0)\in\mathbb{R}\times\mathbb{R}$. ***Observații:*** dacă $d=0$ sau $q=0$ atunci alegem acea ecuație și împărțim cu $y^2$ (sau descompunem în factori). Dacă $d\neq 0$ și $q\neq 0$ înmulțim convenabil ecuațiile și le adunăm/scădem astfel încât să obținem $0$ în dreapta.
 **sisteme simetrice:**
-$\geq$ O ecuație în necunoscutele $x$ și $y$ se numește *simetrică* dacă prin schimbarea necunoscutelor între ele ecuația nu se schimbă: $\begin{aligned}[t] &2x^2-3x-3y+2y^2=5 \\ &x\longleftrightarrow y:\,2y^2-3y-3x+2x^2=5\end{aligned}$ (de exemplu). Un sistem în care ambele ecuații sunt simetrice se numește *sistem simetric*. Indicație generală de rezolvare: $\text{notăm }S=x+y,\,P=xy\implies\text{ sistemul în necunoscutele }S\text{ și }P\text{ este mai simplu}$
+$\geq$ O ecuație în necunoscutele $x$ și $y$ se numește *simetrică* dacă prin schimbarea necunoscutelor între ele ecuația nu se schimbă: $\begin{aligned}[t] &2x^2-3x-3y+2y^2=5 \\ &x\longleftrightarrow y:\,2y^2-3y-3x+2x^2=5\end{aligned}$ (de exemplu). Un sistem în care ambele ecuații sunt simetrice se numește *sistem simetric*. Indicație generală de rezolvare: $\text{notăm }S=x+y,\,P=xy\Longrightarrow\text{ sistemul în necunoscutele }S\text{ și }P\text{ este mai simplu}$
 
 
 # GEOMETRIE - CLASA A IX-A
@@ -248,7 +248,7 @@ $\geq$ Spunem că segmentele orientate $\overline{AB}$ și $\overline{CD}$ sunt 
 $\geq$ Propietăți:
 $\overline{AB}\sim\overline{AB}\text{ (reflexitivitate)}$
 $\overline{AB}\sim\overline{CD}\Longleftrightarrow\overline{CD}\sim\overline{AB}\text{ (simetrie)}$
-$\left.\begin{aligned}\overline{AB}\sim\overline{CD}\\ \overline{CD}\sim\overline{EF}\end{aligned}\right\} \implies\overline{AB}\sim\overline{EF}\text{ (tranzitivitate)}$
+$\left.\begin{aligned}\overline{AB}\sim\overline{CD}\\ \overline{CD}\sim\overline{EF}\end{aligned}\right\} \Longrightarrow\overline{AB}\sim\overline{EF}\text{ (tranzitivitate)}$
 $\geq$ Deoarece relația de echipolență este reflexivă, simetrică și tranzitivă, echipolența este și o *relație de echivalență*, ceea ce o determină să împartă mulțimea tuturor segmentelor orientate în *clase de echivalență*. ***Observație:*** pentru un segment orientat dat există o infinitate de segmente orientate echipolente cu el.
 $\geq$ Mulțimea tuturor segmentelor orientate echipolente cu un segment orientat dat se numește *vector*. Vectorul este o clasă de echivalență. ***Observație:*** oricare segment orientat este considerat *reprezentant* al vectorului: $\begin{aligned}[t]&\overline{AB}\text{ segment orientat}\\ &\overrightarrow{AB}\text{ vector (liber)}\\ &\overrightarrow{AB}=\left\{\overline{AB},\,\overline{CD},\,\overline{EF},\,...\right\}\end{aligned}$
 $\geq$ Prin *modulul* sau *lungimea* vectorului $\overrightarrow{AB}$ înțelegem $|\overrightarrow{AB}|=AB=BA$.
@@ -265,12 +265,12 @@ $-\overrightarrow v\longrightarrow\text{ opusul vectorului }\overrightarrow v;\,
 **adunarea vectorilor:**
 $\geq$ Notăm cu $V$ mulțimea tuturor vectorilor. Dacă avem vectorii $\overrightarrow u$ și $\overrightarrow v$, atunci și suma lor, vectorul $\overrightarrow w=\overrightarrow u+\overrightarrow v$ , aparține de asemenea lui $V$.
 1) $\overrightarrow u$ și $\overrightarrow v$ au ***același*** sens: 
-$\left.\begin{aligned}\overrightarrow u=\overrightarrow{AB} \\ \overrightarrow v=\overrightarrow{BC}\end{aligned}\right\} \implies\overrightarrow u+\overrightarrow v=\overrightarrow{AC}=\overrightarrow w$
+$\left.\begin{aligned}\overrightarrow u=\overrightarrow{AB} \\ \overrightarrow v=\overrightarrow{BC}\end{aligned}\right\} \Longrightarrow\overrightarrow u+\overrightarrow v=\overrightarrow{AC}=\overrightarrow w$
 direcție: aceeași cu $\overrightarrow u$ și $\overrightarrow v$
 sens: același cu $\overrightarrow u$ și $\overrightarrow v$
 modul: $|\overrightarrow u+\overrightarrow v|=|\overrightarrow u|+|\overrightarrow v|$
 2) $\overrightarrow u$ și $\overrightarrow v$ au sens ***opus***:
-$\left.\begin{aligned}&\overrightarrow u=\overrightarrow{AB} \\&\overrightarrow v=\overrightarrow{BC}\end{aligned}\right\}\implies\overrightarrow u+\overrightarrow v=\overrightarrow{AC}$
+$\left.\begin{aligned}&\overrightarrow u=\overrightarrow{AB} \\&\overrightarrow v=\overrightarrow{BC}\end{aligned}\right\}\Longrightarrow\overrightarrow u+\overrightarrow v=\overrightarrow{AC}$
 direcție: comună cu $\overrightarrow u$ și $\overrightarrow v$
 sens: același cu $\overrightarrow u$ ***pentru că*** $|\overrightarrow u|>|\overrightarrow v|$
 3) $\overrightarrow u$ și $\overrightarrow v$  au sens ***opus*** și $|\overrightarrow u|=|\overrightarrow v|$
@@ -279,9 +279,9 @@ $\overrightarrow u+\overrightarrow v=\overrightarrow 0$
 $\overrightarrow u+(-\overrightarrow u)=\overrightarrow 0$
 4) $\overrightarrow u$ și $\overrightarrow v$ au ***direcții diferite***:
 *Regula triunghiului:*
-$\left.\begin{aligned}&\overrightarrow u=\overrightarrow{AB}\\ &\overrightarrow v=\overrightarrow{BC}\end{aligned}\right\}\implies\overrightarrow u+\overrightarrow v=\overrightarrow{AC}$
+$\left.\begin{aligned}&\overrightarrow u=\overrightarrow{AB}\\ &\overrightarrow v=\overrightarrow{BC}\end{aligned}\right\}\Longrightarrow\overrightarrow u+\overrightarrow v=\overrightarrow{AC}$
 *Regula paralelogramului:*
-$\left.\begin{aligned}&\overrightarrow u=\overrightarrow{AB}\\ &\overrightarrow v=\overrightarrow{AC}\\ &\text{ABCD paralelogram}\end{aligned}\right\}\implies\overrightarrow u+\overrightarrow v=\overrightarrow{AD}$
+$\left.\begin{aligned}&\overrightarrow u=\overrightarrow{AB}\\ &\overrightarrow v=\overrightarrow{AC}\\ &\text{ABCD paralelogram}\end{aligned}\right\}\Longrightarrow\overrightarrow u+\overrightarrow v=\overrightarrow{AD}$
 $\forall A,B,C$ puncte din plan: $\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}$
 
 $\geq$ Proprietăți:
@@ -303,10 +303,10 @@ $\geq$ Doi vectori care au aceeași direcție se numesc vectori *coliniari*. Fie
 $\geq$ Dacă $\overrightarrow u$ și $\overrightarrow v$ nu au aceeași direcție, atunci ei se numesc *necoliniari*. ***Consecință:*** dacă $\overrightarrow u$ și $\overrightarrow v$ sunt necoliniari și $p\cdot\overrightarrow u+q\cdot\overrightarrow v,\,p,q\in\mathbb{R}$ atunci $p=q=0$.
 $\geq$ Mulțimea formattă din doi vectori necoliniari se numește *bază*. ***Observație:*** orice vector din plan se exprimă în mod unic în funcție de doi vectori necoliniari.
 $(\overrightarrow u,\overrightarrow v)$ bază
-$\left.\begin{aligned}&\overrightarrow w=a\cdot\overrightarrow u+b\cdot\overrightarrow v\\ &\overrightarrow w=c\cdot\overrightarrow u+d\cdot\overrightarrow v\end{aligned}\right\}\implies a=c,\,b=d$
+$\left.\begin{aligned}&\overrightarrow w=a\cdot\overrightarrow u+b\cdot\overrightarrow v\\ &\overrightarrow w=c\cdot\overrightarrow u+d\cdot\overrightarrow v\end{aligned}\right\}\Longrightarrow a=c,\,b=d$
 
 $a\cdot\overrightarrow u+b\cdot\overrightarrow v=c\cdot\overrightarrow u+d\cdot\overrightarrow v$
-$\left.\begin{aligned}&(a-c)\overrightarrow u+(b-d)\overrightarrow v=\overrightarrow 0 \\&\text{fie }p=a-c\text{ și } q=b-d \\&\overrightarrow u,\,\overrightarrow v\text{ necoliniari}\end{aligned}\right\}\implies\begin{aligned}[t]&p=q=0 \\&a=c \\&b=d\end{aligned}$
+$\left.\begin{aligned}&(a-c)\overrightarrow u+(b-d)\overrightarrow v=\overrightarrow 0 \\&\text{fie }p=a-c\text{ și } q=b-d \\&\overrightarrow u,\,\overrightarrow v\text{ necoliniari}\end{aligned}\right\}\Longrightarrow\begin{aligned}[t]&p=q=0 \\&a=c \\&b=d\end{aligned}$
 
 **DESCOMPUNEREA UNUI VECTOR**
 $\geq$ Pentru orice vector $\overrightarrow w\in V\,\,\,\exists a,b\in\mathbb{R}$ și baza $(\overrightarrow u,\,\overrightarrow v)$ astfel încât $\overrightarrow w=a\cdot\overrightarrow u+b\cdot\overrightarrow v$, unde $a$ și $b$ se numesc *componentele* lui $\overrightarrow w$ după baza $(\overrightarrow u,\,\overrightarrow v)$.
@@ -317,7 +317,7 @@ $\geq$ Vectorii $\overrightarrow i$ și $\overrightarrow j$  se numesc *versori 
 $\begin{aligned}&|\overrightarrow i|=|\overrightarrow j|=1 \\&\overrightarrow i\perp\overrightarrow j \\&\overrightarrow i\text{ direcția lui }Ox \\&\overrightarrow j\text{ direcția lui }Oy\end{aligned}$
 Cum $\overrightarrow i$ și $\overrightarrow j$ sunt vectori necoliniari, ei reprezintă o bază.
 $\geq$ Orice vector $\overrightarrow{OA}$ dintr-un reper cartezian unde $O$ se numește *origine* și are coordonatele $(0,0)$ poate fi descompus după baza $(\overrightarrow i,\,\overrightarrow j)$ după cum urmează: $\overrightarrow{OA}=x_a\cdot\overrightarrow i+y_a\cdot\overrightarrow j$. $\overrightarrow{AB}=(x_B-x_A)\overrightarrow i+(y_B-y_A)\overrightarrow j,\,\forall A,B$ din plan.
-$\geq$ Operațiile cu vectorii scriși în funcție de $\overrightarrow i$ și $\overrightarrow j$ se realizează în felul următor: $\overrightarrow u=a\cdot\overrightarrow i+b\cdot\overrightarrow j,\,\overrightarrow v=c\cdot\overrightarrow i+d\cdot\overrightarrow j\implies\overrightarrow u+\overrightarrow v=(a+c)\overrightarrow i+(b+d)\overrightarrow j,\,k\cdot\overrightarrow u=k\cdot a\cdot\overrightarrow i+k\cdot b\cdot\overrightarrow j$. Modulul vectorului $\overrightarrow u$ poate fi exprimat în funcție de componentele $a$ și $b$ folosind formula $|\overrightarrow u|=\sqrt{a^2+b^2}$. ***Observații:*** $\overrightarrow u=\overrightarrow v\Longleftrightarrow a=c,\,b=d;\,\,\,\overrightarrow u,\,\overrightarrow v\text{ coliniari}\Longleftrightarrow\large\frac ac=\frac bd$.
+$\geq$ Operațiile cu vectorii scriși în funcție de $\overrightarrow i$ și $\overrightarrow j$ se realizează în felul următor: $\overrightarrow u=a\cdot\overrightarrow i+b\cdot\overrightarrow j,\,\overrightarrow v=c\cdot\overrightarrow i+d\cdot\overrightarrow j\Longrightarrow\overrightarrow u+\overrightarrow v=(a+c)\overrightarrow i+(b+d)\overrightarrow j,\,k\cdot\overrightarrow u=k\cdot a\cdot\overrightarrow i+k\cdot b\cdot\overrightarrow j$. Modulul vectorului $\overrightarrow u$ poate fi exprimat în funcție de componentele $a$ și $b$ folosind formula $|\overrightarrow u|=\sqrt{a^2+b^2}$. ***Observații:*** $\overrightarrow u=\overrightarrow v\Longleftrightarrow a=c,\,b=d;\,\,\,\overrightarrow u,\,\overrightarrow v\text{ coliniari}\Longleftrightarrow\large\frac ac=\frac bd$.
 
 **PARALELISM, COLINIARITATE ȘI CONCURENȚĂ**
 $\geq$ Fie segmentul $[AB]$, punctul $M\in[AB]$, punctul fix $O\notin[AB]$ și raportul ${\large\frac{MA}{MB}}=k>0$ în care punctul $M$ împarte segmentul $[AB]$. $\overrightarrow{OA}$ se numește *vectorul de poziție* al punctului $A$ și se notează $\overrightarrow{r_A}$. Vectorul de poziție al punctului $M$ poate fi exprimat în funcție de $\overrightarrow{r_A}$ și $\overrightarrow{r_B}\,\,(\overrightarrow{OB})$: $\overrightarrow{OM}={\large\frac1{k+1}}\overrightarrow{OA}+{\large\frac k{k+1}}\overrightarrow{OB}$. Dacă $M$ este mijlocul segmentului $[AB]$, atunci $\overrightarrow{OM}={\large\frac12}(\overrightarrow{OA}+\overrightarrow{OB})$.
@@ -352,8 +352,8 @@ $\geq$ *Radianul* este măsura unui arc de cerc a cărui lungime este egală cu 
 **CERCUL TRIGONOMETRIC**
 $\geq$ Orice sistem cartezian este compus din patru *cadrane:* $\begin{aligned}[t]&\text{cadranul I: }x>0,\,y>0 \\&\text{cadranul II: }x<0,\,y>0 \\&\text{cadranul III: }x<0,\,y<0 \\&\text{cadranul IV: }x>0,\,y<0\end{aligned}$
 $\geq$ Fie punctele $A(x_A,\,y_A)$ și $B(x_B,\,y_B)$. *Distanța* dintre punctele $A$ și $B$ se calculează prin formula $AB=\sqrt{(x_A-x_B)^2+(y_A-y_B)^2}$. ***Observații:*** dacă $A\in Ox$, atunci $A$ are coordonatele $(x,\,0),\,x\in\mathbb{R}$; dacă $A\in Oy$, atunci $A$ are coordonatele $(0,\,y),\,y\in\mathbb{R}$.
-$\geq$ Cercul cu centrul în originea axelor $O$ și rază $1$ împreună cu cele două *sensuri de parcurgere* (pozitiv, respectiv negativ) se numește *cerc trigonometric*. $\forall t\in[0,2\pi]$ îi asociem $M_t\in\mathscr{C}$ astfel încât $l_{\overset{\frown}{AB}_t}=t$. $\forall t\in\mathbb{R}\implies t=2\pi\cdot k+t_0,$ unde $k\in\mathbb{Z},\,t_0\in[0,2\pi)$ rest. ***Observație:*** oricărui număr real $t$ îi putem asocia un punct pe cercul trigonometric astfel încât lungimea arcului $\overset{\frown}{AM}$ să fie $t_0$. 
-$\geq$ Funcția $F:\mathbb{R}\rightarrow\mathscr{C}(0,1),\,F(t)=M_t\in\mathscr{C}$ se numește *funcția de acoperire a cercului trigonometric.* $\forall t\in\mathbb{R}\rightarrow M_t\in\mathscr{C}\implies M_t(x_M,\,y_M)$.
+$\geq$ Cercul cu centrul în originea axelor $O$ și rază $1$ împreună cu cele două *sensuri de parcurgere* (pozitiv, respectiv negativ) se numește *cerc trigonometric*. $\forall t\in[0,2\pi]$ îi asociem $M_t\in\mathscr{C}$ astfel încât $l_{\overset{\frown}{AB}_t}=t$. $\forall t\in\mathbb{R}\Longrightarrow t=2\pi\cdot k+t_0,$ unde $k\in\mathbb{Z},\,t_0\in[0,2\pi)$ rest. ***Observație:*** oricărui număr real $t$ îi putem asocia un punct pe cercul trigonometric astfel încât lungimea arcului $\overset{\frown}{AM}$ să fie $t_0$. 
+$\geq$ Funcția $F:\mathbb{R}\rightarrow\mathscr{C}(0,1),\,F(t)=M_t\in\mathscr{C}$ se numește *funcția de acoperire a cercului trigonometric.* $\forall t\in\mathbb{R}\rightarrow M_t\in\mathscr{C}\Longrightarrow M_t(x_M,\,y_M)$.
 
 **FUNCȚIILE  SINUS ȘI COSINUS**
 $\geq$ Fie un număr real $t$ și $M_t\in\mathscr{C}$ punctul corespunzător pe cercul trigonometric. Prin *cosinusul* numărului real $t$ înțelegem abscisa punctului $M$ și notăm $\cos t=x_M$. Prin *sinusul* numărului real $t$ înțelegem ordonata punctului $M$ și notăm $\sin t=y_M$. Funcția $f:\mathbb{R}\rightarrow\mathbb{R},\,f(t)=\cos t$ se numește *funcția cosinus* și funcția $g:\mathbb{R}\rightarrow\mathbb{R},\,g(t)=\sin t$ se numește *funcția sinus*. Intervalul $(0,\,2\pi)$ se numește *primul cerc trigonometric*.
@@ -364,11 +364,11 @@ $\geq$ Fie un număr real $t$ și $M_t\in\mathscr{C}$ punctul corespunzător pe 
 | $\cos x$ | $1$ |           $0$            | $-1$  |             $0$             |  $1$   |
 
 $\geq$ Proprietăți:
-$\forall x\in\mathbb{R}\implies\cos x\in[-1,\,1],\,\sin x\in[-1,\,1]$
+$\forall x\in\mathbb{R}\Longrightarrow\cos x\in[-1,\,1],\,\sin x\in[-1,\,1]$
 $\sin^2x+\cos^2x=1,\,\forall x\in\mathbb{R}$ ***Observație:*** $(\cos\,x)^2=\cos^2x\neq\cos\,x^2$
-$\begin{cases}\sin(x+2k\pi)=\sin x \\ \cos(x+2k\pi)=\cos x,\,\forall x\in\mathbb{R},\,\forall k\in\mathbb{Z}\end{cases}\implies$ funcțiile $\sin$ și $\cos$ sunt funcții periodice cu perioada de forma $T=2k\pi,\,k\in\mathbb{Z}$
-$\cos(-x)=\cos x,\,\forall x\in\mathbb{R}\implies$ funcția cosinus este o funcție ***pară***
-$\sin(-x)=-\sin x,\,\forall x\in\mathbb{R}\implies$ funcția sinus este o funcție ***impară***
+$\begin{cases}\sin(x+2k\pi)=\sin x \\ \cos(x+2k\pi)=\cos x,\,\forall x\in\mathbb{R},\,\forall k\in\mathbb{Z}\end{cases}\Longrightarrow$ funcțiile $\sin$ și $\cos$ sunt funcții periodice cu perioada de forma $T=2k\pi,\,k\in\mathbb{Z}$
+$\cos(-x)=\cos x,\,\forall x\in\mathbb{R}\Longrightarrow$ funcția cosinus este o funcție ***pară***
+$\sin(-x)=-\sin x,\,\forall x\in\mathbb{R}\Longrightarrow$ funcția sinus este o funcție ***impară***
 
 |          | $\text{CI}$ | $\text{CII}$ | $\text{CIII}$ | $\text{CIV}$ |
 | :------: | :---------: | :----------: | :-----------: | :----------: |
@@ -399,17 +399,17 @@ $$\tan t=\frac{\sin t}{\cos t},\,t\notin\left\{(2k+1)\frac\pi2,\,k\in\mathbb{Z}\
 $\geq$ Prin *tangenta* numărului $t\in\mathbb{R}\setminus\left\{(2k+1){\large\frac\pi2}\,\middle|\,k\in\mathbb{Z}\right\}$ înțelegem $\tan t={\large\frac{\sin t}{\cos t}}$. Prin *cotangenta* numărului $t\in\mathbb{R}\setminus\left\{k\pi\,\middle|\,k\in\mathbb{Z}\right\}$ înțelegem $\cot t={\LARGE\frac{\cos t}{\sin t}}$. 
 $\geq$ Funcția $$\tan t:\mathbb{R}\setminus\left\{(2k+1)\frac\pi2\,\middle|\,k\in\mathbb{Z}\right\}\rightarrow\mathbb{R},\,\tan=\frac{\sin t}{\cos t}$$ se numește *funcția tangentă*. Funcția $$\cot t:\mathbb{R}\setminus\left\{k\pi\,\middle|\,k\in\mathbb{Z}\right\}\rightarrow\mathbb{R},\,\cot t=\frac{\cos t}{\sin t}$$ se numește *funcția cotangentă*.
 $\geq$ Proprietăți:
-$\begin{cases}\forall t\in\mathbb{R}\setminus\left\{(2k+1){\large\frac\pi2}\,\middle|\,k\in\mathbb{Z}\right\}\implies\tan t\in\mathbb{R} \\ \forall t\in\mathbb{R}\setminus\left\{k\pi\,\middle|\,k\in\mathbb{Z}\right\}\implies\cot t\in\mathbb{R}\end{cases}$
+$\begin{cases}\forall t\in\mathbb{R}\setminus\left\{(2k+1){\large\frac\pi2}\,\middle|\,k\in\mathbb{Z}\right\}\Longrightarrow\tan t\in\mathbb{R} \\ \forall t\in\mathbb{R}\setminus\left\{k\pi\,\middle|\,k\in\mathbb{Z}\right\}\Longrightarrow\cot t\in\mathbb{R}\end{cases}$
 
 $\begin{cases}1+\tan^2x={\large\frac1{\cos^2x}},\,\forall x\in D_1,\,D_1=\mathbb{R}\setminus\left\{(2k+1){\large\frac\pi2}\,\middle|\,k\in\mathbb{Z}\right\} \\ 1+\cot^2x={\large\frac1{\sin^2x}},\,\forall x\in D_2,\,D_2=\mathbb{R}\setminus\left\{k\pi\,\middle|\,k\in\mathbb{Z}\right\}\end{cases}$
 
-$\begin{cases}\tan(x+k\pi)=\tan x,\,\forall x\in D_1,\,\forall k\in\mathbb{Z} \\ \cot(x+k\pi)=\cot x,\,\forall x\in D_2,\,\forall k\in\mathbb{Z}\end{cases}\implies$ funcțiile $\tan$ și $\cot$ au perioadă principală $\pi$
+$\begin{cases}\tan(x+k\pi)=\tan x,\,\forall x\in D_1,\,\forall k\in\mathbb{Z} \\ \cot(x+k\pi)=\cot x,\,\forall x\in D_2,\,\forall k\in\mathbb{Z}\end{cases}\Longrightarrow$ funcțiile $\tan$ și $\cot$ au perioadă principală $\pi$
 
 |   $x$    | $\displaystyle\left(0,\,\frac\pi2\right)$ | $\displaystyle\left(\frac\pi2,\,\pi\right)$ | $\displaystyle\left(\pi,\,\frac{3\pi}2\right)$ | $\displaystyle\left(\frac{3\pi}2,\,2\pi\right)$ |
 | :------: | :---------------------------------------: | :-----------------------------------------: | :--------------------------------------------: | :---------------------------------------------: |
 | $\tan x$ |                   **+**                   |                    **-**                    |                     **+**                      |                      **-**                      |
 | $\cot x$ |                   **+**                   |                    **-**                    |                     **+**                      |                      **-**                      |
-$\begin{cases}\tan(-x)=-\tan x,\,\forall x\in D_1 \\ \cot(-x)=-\cot x,\,\forall x\in D_2\end{cases}\implies$ funcțiile $\tan$ și $\cot$ sunt impare
+$\begin{cases}\tan(-x)=-\tan x,\,\forall x\in D_1 \\ \cot(-x)=-\cot x,\,\forall x\in D_2\end{cases}\Longrightarrow$ funcțiile $\tan$ și $\cot$ sunt impare
 $\begin{cases}\tan\left(\frac\pi2-x\right)=\cot x \\ \cot\left(\frac\pi2-x\right)=\tan x\end{cases}$
 
 **FORMULE PENTRU TANGENTA SUMEI ȘI DIFERENȚEI DE UNGHIURI**
@@ -430,10 +430,10 @@ $$\sin x+\sin y=2\sin\frac{x+y}2\cdot\cos\frac{x-y}2,\,\,\sin x-\sin y=2\cos\fra
 **din produse în sume:**$$\sin a\sin b=\frac12\bigg[\cos(a-b)-\cos(a+b)\bigg],\,\,\cos a\cos b=\frac12\bigg[\cos(a+b)+\cos(a-b)\bigg]$$$$\sin a\cos b=\frac12\bigg[\sin(a+b)+\sin(a-b)\bigg]$$
 **PRODUSUL SCALAR A DOI VECTORI**
 $\geq$ Fie $\overrightarrow u$ și $\overrightarrow v$ vectori astfel încât $m(\angle\overrightarrow u,\,\overrightarrow v)=\alpha$. Prin *produsul scalar* al vectorilor $\overrightarrow u$ și $\overrightarrow v$ înțelegem numărul real notat $\overrightarrow u\cdot\overrightarrow v$ cu proprietatea $\overrightarrow u\cdot\overrightarrow v=|\overrightarrow u|\cdot|\overrightarrow v|\cdot\cos\alpha$, dacă $\overrightarrow u$ și $\overrightarrow v$ nenuli sau $\overrightarrow u\cdot\overrightarrow v=0$, dacă $\overrightarrow u$ sau $\overrightarrow v$ nul. ***Observație:*** $\overrightarrow u\perp\overrightarrow v\Longleftrightarrow\overrightarrow u\cdot\overrightarrow v=0,\,\cos\alpha=0$. Există patru cazuri particulare:
-1) $\alpha=0\implies\cos\alpha=1\implies\overrightarrow u\cdot\overrightarrow v=|\overrightarrow u||\overrightarrow v|:$ ***aceeași*** direcție, ***același*** sens
-2) $\alpha=\pi\implies\cos\alpha=-1\implies\overrightarrow u\cdot\overrightarrow v=-|\overrightarrow u||\overrightarrow v|:$ ***aceeași*** direcție, sens ***diferit***
-3) $\overrightarrow u\cdot\overrightarrow v>0\implies\cos\alpha>0\implies\alpha\in\displaystyle\left(0,\frac\pi2\right)$
-4) $\overrightarrow u\cdot\overrightarrow v<0\implies\cos\alpha<0\implies\alpha\in\displaystyle\left(\frac\pi2,\pi\right)$
+1) $\alpha=0\Longrightarrow\cos\alpha=1\Longrightarrow\overrightarrow u\cdot\overrightarrow v=|\overrightarrow u||\overrightarrow v|:$ ***aceeași*** direcție, ***același*** sens
+2) $\alpha=\pi\Longrightarrow\cos\alpha=-1\Longrightarrow\overrightarrow u\cdot\overrightarrow v=-|\overrightarrow u||\overrightarrow v|:$ ***aceeași*** direcție, sens ***diferit***
+3) $\overrightarrow u\cdot\overrightarrow v>0\Longrightarrow\cos\alpha>0\Longrightarrow\alpha\in\displaystyle\left(0,\frac\pi2\right)$
+4) $\overrightarrow u\cdot\overrightarrow v<0\Longrightarrow\cos\alpha<0\Longrightarrow\alpha\in\displaystyle\left(\frac\pi2,\pi\right)$
 
 $\geq$ Proprietăți:
 $\overrightarrow u\cdot\overrightarrow v=\overrightarrow v\cdot\overrightarrow u\text{ (comutativitate)}$
@@ -470,14 +470,14 @@ $\begin{cases}\tan{\Large\frac A2}=\sqrt{\Large\frac{(p-b)(p-c)}{p(p-a)}}\quad\B
 $\geq$ *A rezolva* un triunghi înseamnă a determina toate elementele sale când cunoaștem câteva dintre ele. ***Observație:*** în cazul unghiurilor este destul să cunoaștem doar o funcție trigonometrică a fiecăruia dintre ele.
 **cazul L.U.L. (latură-unghiu-latură):**
 $\begin{cases}AB=c \\ BC=a \\ m(\angle B)=B\end{cases}$
-$T\cos\implies AC^2=a^2+c^2-2ac\cos B$
-$T\cos\implies\cos A={\Large\frac{b^2+c^2-a^2}{2bc}}$
+$T\cos\Longrightarrow AC^2=a^2+c^2-2ac\cos B$
+$T\cos\Longrightarrow\cos A={\Large\frac{b^2+c^2-a^2}{2bc}}$
 $C=180\degree-A-B$
 **cazul U.L.U. (unghi-latură-unghi):**
-$\begin{cases}m(\angle A)=A \\ m(\angle B)=B \\ AB=c\end{cases}\implies C=180\degree-(A+B)$
-$T\sin\implies{\large\frac a{\sin A}=\frac b{\sin B}=\frac c{\sin C}}=2R\implies a={\Large\frac{c\sin A}{\sin C}},\,b={\Large\frac{c\sin B}{\sin C}}$
+$\begin{cases}m(\angle A)=A \\ m(\angle B)=B \\ AB=c\end{cases}\Longrightarrow C=180\degree-(A+B)$
+$T\sin\Longrightarrow{\large\frac a{\sin A}=\frac b{\sin B}=\frac c{\sin C}}=2R\Longrightarrow a={\Large\frac{c\sin A}{\sin C}},\,b={\Large\frac{c\sin B}{\sin C}}$
 **cazul L.L.L. (latură-latură-latură):**
-$T\cos\implies\cos A={\Large\frac{b^2+c^2-a^2}{2bc}},\,\cos B={\Large\frac{c^2+a^2-b^2}{2ac}}$
+$T\cos\Longrightarrow\cos A={\Large\frac{b^2+c^2-a^2}{2bc}},\,\cos B={\Large\frac{c^2+a^2-b^2}{2ac}}$
 $C=\pi-(A+B)$
 
 **FORMULE PENTRU ARIA UNUI TRIUNGHI**
@@ -551,8 +551,8 @@ $\begin{cases}\Large a^{\log_ax}=x \\ \Large a^{\log_bc}=c^{\log_ba} \end{cases}
 $\Large\log_ax<\log_ay\Longleftrightarrow\left\{\begin{aligned} &x<y,\text{ dacă }a>1 \\ &x>y,\text{ dacă }a\in(0,1)\end{aligned}\right.$
 
 **NUMERE COMPLEXE**
-$\geq$ Se definește $\large\mathbb{R}\times\mathbb{R}=\left\{(a,b)\,\middle|\,a,b\in\mathbb{R}\right\}$ cu operația de *adunare*: $\large(a_1,\,b_1)+(a_2,\,b_2)=(a_1+a_2,\,b_1+b_2)\in\mathbb{R}\times\mathbb{R}$ și operația de *înmulțire*: $\large(a_1,\,b_1)\cdot(a_2,\,b_2)=(a_1a_2-b_1b_2,\,a_1b_2+a_2b_1)\in\mathbb{R}\times\mathbb{R}$.  ***Observație:*** dacă $b_1=b_2=0$ adunarea și înmulțirea în $\large\mathbb{R}\times\mathbb{R}$ se reduce la adunarea și înmulțirea $\mathbb{R}\implies$ identificăm perechea $(a,\,0)$ cu numărul real $\large a$: $\large(a,\,0)=a\in\mathbb{R}$.
-$\geq$ Mulțimea $\mathbb{R}\times\mathbb{R}$ împreună cu cele două operații de adunare și înmulțire se numește mulțimea numerelor *complexe* și se notează cu $\large\mathbb{C}$. Orice element $\large z=(a,\,b)\in\mathbb{C}$ se numește *număr complex.* Notăm $\large(0,\,1)=i\in\mathbb{C}$, unde $\large i$ se numește *unitate imaginară* și are proprietatea $\large i^2=-1$. Notația $\large z=a+bi,\,a,b\in\mathbb{R},\,i^2=-1$ se numește *forma algebrică* a numărului complex $\large z$. $\large a$ se numește *parte reală* și se notează $\large\text{Re}(z)$ și $\large bi$ se numește *parte imaginară*, unde $\large b$ se numește *coeficientul* părții imaginare și se notează $\large\text{Im}(z)$. ***Observație:*** fie $\large z=a+bi\in\mathbb{C},\,a,b\in\mathbb{R},\,i^2=-1$. $\large z\in\mathbb{R}\Longleftrightarrow b=0$. Numerele reale sunt numere complexe cu coeficientul părții imaginare $\large 0\implies\mathbb{R}\subset\mathbb{C}.$ 
+$\geq$ Se definește $\large\mathbb{R}\times\mathbb{R}=\left\{(a,b)\,\middle|\,a,b\in\mathbb{R}\right\}$ cu operația de *adunare*: $\large(a_1,\,b_1)+(a_2,\,b_2)=(a_1+a_2,\,b_1+b_2)\in\mathbb{R}\times\mathbb{R}$ și operația de *înmulțire*: $\large(a_1,\,b_1)\cdot(a_2,\,b_2)=(a_1a_2-b_1b_2,\,a_1b_2+a_2b_1)\in\mathbb{R}\times\mathbb{R}$.  ***Observație:*** dacă $b_1=b_2=0$ adunarea și înmulțirea în $\large\mathbb{R}\times\mathbb{R}$ se reduce la adunarea și înmulțirea $\mathbb{R}\Longrightarrow$ identificăm perechea $(a,\,0)$ cu numărul real $\large a$: $\large(a,\,0)=a\in\mathbb{R}$.
+$\geq$ Mulțimea $\mathbb{R}\times\mathbb{R}$ împreună cu cele două operații de adunare și înmulțire se numește mulțimea numerelor *complexe* și se notează cu $\large\mathbb{C}$. Orice element $\large z=(a,\,b)\in\mathbb{C}$ se numește *număr complex.* Notăm $\large(0,\,1)=i\in\mathbb{C}$, unde $\large i$ se numește *unitate imaginară* și are proprietatea $\large i^2=-1$. Notația $\large z=a+bi,\,a,b\in\mathbb{R},\,i^2=-1$ se numește *forma algebrică* a numărului complex $\large z$. $\large a$ se numește *parte reală* și se notează $\large\text{Re}(z)$ și $\large bi$ se numește *parte imaginară*, unde $\large b$ se numește *coeficientul* părții imaginare și se notează $\large\text{Im}(z)$. ***Observație:*** fie $\large z=a+bi\in\mathbb{C},\,a,b\in\mathbb{R},\,i^2=-1$. $\large z\in\mathbb{R}\Longleftrightarrow b=0$. Numerele reale sunt numere complexe cu coeficientul părții imaginare $\large 0\Longrightarrow\mathbb{R}\subset\mathbb{C}.$ 
 $\geq$ Operațiile în $\large\mathbb{C}$ se realizează după cum urmează: 
 $\large\begin{aligned} z_1+z_2&=(a_1+a_2)+(b_1+b_2)i \\ z_1\cdot z_2&=(a_1a_2-b_1b_2)+(a_1b_2+a_2b_1)i \end{aligned}$
 $\geq$ Puteriile lui $\large i$ urmăresc următorul tipar:  $\large\begin{aligned}[t] &i^{4k+1}=i \\ &i^{4k+2}=-1 \\ &i^{4k+3}=-i \\ &i^{4k}=1 \end{aligned}$
@@ -561,21 +561,21 @@ $\geq$ Proprietățile adunării:
 $\large(z_1+z_2)+z_3=z_1+(z_2+z_3),\,\forall z_1,z_2,z_3\in\mathbb{C}\text{ (asociativitate)}$
 $\large z_1+z_2=z_1+z_2,\,\forall z_1,z_2\in\mathbb{C}\text{ (comutativitate)}$
 $\large0=0+0\cdot i\in\mathbb{C},\,z+0=0+z=z,\,\forall z\in\mathbb{C}\text{ (element neutru)}$
-$\large\forall z\in\mathbb{C},\,z=a+bi\,\,\exists-z=-a-bi\text{ astfel încât }z+(-z)=0\implies\text{scăderea: }z_1-z_2=z_1+(-z_2)$
+$\large\forall z\in\mathbb{C},\,z=a+bi\,\,\exists-z=-a-bi\text{ astfel încât }z+(-z)=0\Longrightarrow\text{scăderea: }z_1-z_2=z_1+(-z_2)$
 $\geq$ Proprietățile înmulțirii:
 $\large(z_1z_2)z_3=z_1\cdot(z_2\cdot z_3),\,\forall z_1,z_2,z_3\in\mathbb{C}\text{ (asociativitate)}$
 $\large z_1\cdot z_2=z_2\cdot z_1,\,\forall z_1,z_2\in\mathbb{C}\text{ (comutativitate)}$
 $\large 1=1+0\cdot i\in\mathbb{C},\,z\cdot1=1\cdot z=z,\,\forall z\in\mathbb{C}\text{ (element neutru)}$
 $\large\forall z\in\mathbb{C},\,z\neq0\,\,\exists{\LARGE\frac1z}\longrightarrow\text{inversul lui z astfel încât }z\cdot{\LARGE\frac1z}=1$
-$\implies\text{împărțirea }{\LARGE\frac{z_1}{z_2}}=z_1\cdot{\LARGE\frac1{z_2}}$
+$\Longrightarrow\text{împărțirea }{\LARGE\frac{z_1}{z_2}}=z_1\cdot{\LARGE\frac1{z_2}}$
 $\large z_1(z_2+z_3)=z_1z_2+z_1z_3,\,\forall z_1,z_2,z_3\in\mathbb{C}\text{ (distributivitatea înmulțirii față de adunare)}$
 $\geq$ Mulțimea $\large i\mathbb{R}^*=\left\{ib\,\middle|\,b\in\mathbb{R}^*\right\}\subset\mathbb{C}$ se numește mulțimea numerelor *pur imaginare*.
 
 **CONJUGATUL UNUI NUMĂR COMPLEX**
 $\geq$ Fie $\large z=a+bi\in\mathbb{C}$. Prin *conjugatul* numărului complex $\large z$ înțelegem numărul complex $\large\overline z=a-bi$. ***Observație:*** $\large\overline{\overline z}=z=a+bi$. $\large z,\overline z$ numere complexe conjugate.
-$\geq$ Proprietatea 1: suma și produsul a două numere complexe conjugate sunt numere reale: $\large\begin{aligned}\forall z\in\mathbb{C}\implies&z+\overline z\in\mathbb{R} \\ &z\cdot\overline z\in\mathbb{R}\end{aligned}$
+$\geq$ Proprietatea 1: suma și produsul a două numere complexe conjugate sunt numere reale: $\large\begin{aligned}\forall z\in\mathbb{C}\Longrightarrow&z+\overline z\in\mathbb{R} \\ &z\cdot\overline z\in\mathbb{R}\end{aligned}$
 $\geq$ Proprietatea 2: conjugatul sumei a două numere complexe este egal cu suma conjugatelor: $\large\overline{z_1+z_2}=\overline{z_1}+\overline{z_2},\,\forall z_1,z_2\in\mathbb{C}$. Generalizare: $\displaystyle\large\overline{\left(\sum_{k=1}^{n}z_k\right)}=\sum_{k=1}^n\overline{z_k}$
-$\geq$ Proprietatea 3: conjugata produsului este egală cu produsul conjugatelor: $\large\overline{z_1\cdot z_2}=\overline{z_1}\cdot\overline{z_2},\,\forall z_1,z_2\in\mathbb{C}$. Generalizare: $\displaystyle\large\overline{\left(\prod_{k=1}^nz_k\right)}=\prod_{k=1}^n\overline{z_k}\implies$ consecință: $\large\overline{z_n}=\overline{z}^n$.
+$\geq$ Proprietatea 3: conjugata produsului este egală cu produsul conjugatelor: $\large\overline{z_1\cdot z_2}=\overline{z_1}\cdot\overline{z_2},\,\forall z_1,z_2\in\mathbb{C}$. Generalizare: $\displaystyle\large\overline{\left(\prod_{k=1}^nz_k\right)}=\prod_{k=1}^n\overline{z_k}\Longrightarrow$ consecință: $\large\overline{z_n}=\overline{z}^n$.
 $\geq$ Proprietatea 4: $\large\begin{aligned}[t]&z\in\mathbb{C} \\ &z=\overline z\Longleftrightarrow z\in\mathbb{R}\end{aligned}$
 $\geq$ Proprietatea 5: $\large\begin{aligned}[t]&z\in\mathbb{C} \\ &z\in i\mathbb{R}^*\begin{aligned}[t]&\Longleftrightarrow\overline z+z=0 \\ &\Longleftrightarrow\overline z=-z\end{aligned}\end{aligned}$
 $\geq$ Proprietatea 6: $\large\overline{ {\LARGE\left(\frac{z_1}{z_2}\right)} }={\LARGE\frac{\overline{z_1} }{\overline{z_2}} },\,\forall z_1,z_2\in\mathbb{C},\,z_2\neq0$
@@ -586,7 +586,7 @@ $\geq$ Proprietăți:
 $\large\begin{cases}|z|\in\mathbb{R},\,|z|\geq0,\,\forall z\in\mathbb{C} \\ |z|=0\Longleftrightarrow z=0\end{cases}$
 $\large z\cdot\overline z=|z|^2,\,\forall z\in\mathbb{C}$
 $\large|z|=|\overline z|,\,\forall z\in\mathbb{C}$
-$\large|z_1\cdot z_2|=|z_1|\cdot|z_2|,\,\forall z_1,z_2\in\mathbb{C}\implies$ consecință: $\large|-z|=|(-1)z|=|-1|\cdot|z|=|z|$. 
+$\large|z_1\cdot z_2|=|z_1|\cdot|z_2|,\,\forall z_1,z_2\in\mathbb{C}\Longrightarrow$ consecință: $\large|-z|=|(-1)z|=|-1|\cdot|z|=|z|$. 
 Generalizare: $\displaystyle\large\left|\prod_{k=1}^nz_k\right|=\prod_{k=1}^n|z_k|,\,\forall n\in\mathbb{N}^*,\,\forall z_1,z_2,...,z_n\in\mathbb{C}$. 
 Caz particular: $\large\begin{aligned}[t] &z_1=z_2=...=z_n=z \\ &|z^n|=|z|^n,\,\forall z\in\mathbb{C},\,n\in\mathbb{N}^*\end{aligned}$
 $\large\left|{\LARGE\frac{z_1}{z_2}}\right|={\LARGE\frac{|z_1|}{|z_2|}},\,\forall z_1,z_2\in\mathbb{C},\,z_2\neq0$
@@ -594,7 +594,7 @@ $\large|z_1+z_2|\leq|z_1|+|z_2|,\,\forall z_1,z_2\in\mathbb{C}$ (inegalitatea tr
 
 **RĂDĂCINILE PĂTRATE ALE UNUI NUMĂR COMPLEX**
 $\geq$ Prin *rădăcina pătrată* a numărului complex $\large z$ înțelegem un număr complex $\large r$ cu proprietatea $\large r^2=z$. Orice număr complex are două rădăcini pătrate care sunt opuse:
-$\large\begin{aligned} &z=a+bi\in\mathbb{C}\text{ se dă} \\ &r=x+yi\in\mathbb{C}\text{ se cere} \\ &\text{rădăcina pătrată al lui }z\implies r^2=z \\ &(x+yi)^2=a+bi\longrightarrow\begin{aligned}[t] &\left|(x+yi)^2\right|=|a+bi| \\ &|x+yi|^2=\sqrt{a^2+b^2} \\ &x^2+y^2=\sqrt{a^2+b^2}\end{aligned} \\ &x^2+2xyi-y^2=a+bi\end{aligned}$
+$\large\begin{aligned} &z=a+bi\in\mathbb{C}\text{ se dă} \\ &r=x+yi\in\mathbb{C}\text{ se cere} \\ &\text{rădăcina pătrată al lui }z\Longrightarrow r^2=z \\ &(x+yi)^2=a+bi\longrightarrow\begin{aligned}[t] &\left|(x+yi)^2\right|=|a+bi| \\ &|x+yi|^2=\sqrt{a^2+b^2} \\ &x^2+y^2=\sqrt{a^2+b^2}\end{aligned} \\ &x^2+2xyi-y^2=a+bi\end{aligned}$
 $\large\begin{cases} x^2-y^2=a \\ 2xy=b \\ x^2+y^2=\sqrt{a^2+b^2}\end{cases}$
 
 **REZOLVAREA ECUAȚIEI DE GRADUL II (cu coeficienți reali)**
@@ -606,17 +606,17 @@ $\geq$ Dacă $\large x_1,x_2\in\mathbb{C}$ sunt rădăcinile ecuației $\large a
 
 **APLICAȚII ALE NUMERELOR COMPLEXE ÎN GEOMETRIE**
 1) reprezentarea geometrică a numerelor complexe: $\large z=a+bi\in\mathbb{C},\,a,b\in\mathbb{R}\longrightarrow M(a,b)\in\mathcal{P},$ unde $\large M$ se numește *imaginea geometrică al lui* $\large z$. $\large z=a+bi$ se numește la rândul său *afixul* punctului $\large M$: $\large z_M=a+bi$. Punctul $\large M$ are și un vector de poziție $\large\overrightarrow{OM}=a\cdot\overrightarrow{i}+b\cdot\overrightarrow{j}$, unde $\large\overrightarrow{i}$ și $\large\overrightarrow{j}$ sunt versorii axelor.
-2) interpretarea geometrică a modulului unui număr complex: $\large z=a+bi\in\mathbb{C}\implies|z|=\sqrt{a^2+b^2},\,M(z)=M(a,b)\implies OM=\sqrt{a^2+b^2}=|z|,$ unde $\large O(0,0)$. 
+2) interpretarea geometrică a modulului unui număr complex: $\large z=a+bi\in\mathbb{C}\Longrightarrow|z|=\sqrt{a^2+b^2},\,M(z)=M(a,b)\Longrightarrow OM=\sqrt{a^2+b^2}=|z|,$ unde $\large O(0,0)$. 
 $\geq$ Modulul unui număr complex reprezintă distanța de la imaginea sa geometrică la originea axelor.
 <br><br><br><br><br>
-3) interpretarea geometrică a adunării și scăderii numerelor complexe: $\large\begin{aligned} &z_1=a_1+b_1i\in\mathbb{C}\longrightarrow M(z_1) \\ &z_2=a_2+b_2i\in\mathbb{C}\longrightarrow N(z_2) \\ &z_1+z_2=(a_1+a_2)+i(b_1+b_2)\longrightarrow P(z_1+z_2)? \\ &\text{fie OMPN paralelogram}\implies\overrightarrow{OM}+\overrightarrow{ON}=\overrightarrow{OP},\,P=P(z_1+z_2) \\ &z_1-z_2=z_1+(-z_2),\,\text{unde }N'(-z_2)\text{ este simetricul lui N față de O} \\ &\overrightarrow{OM}+\overrightarrow{ON'}=\overrightarrow{OQ}=\overrightarrow{NM}\text{ deoarece OQMN paralelogram} \\ &\implies MN=OQ=|z_Q|\end{aligned}$
+3) interpretarea geometrică a adunării și scăderii numerelor complexe: $\large\begin{aligned} &z_1=a_1+b_1i\in\mathbb{C}\longrightarrow M(z_1) \\ &z_2=a_2+b_2i\in\mathbb{C}\longrightarrow N(z_2) \\ &z_1+z_2=(a_1+a_2)+i(b_1+b_2)\longrightarrow P(z_1+z_2)? \\ &\text{fie OMPN paralelogram}\Longrightarrow\overrightarrow{OM}+\overrightarrow{ON}=\overrightarrow{OP},\,P=P(z_1+z_2) \\ &z_1-z_2=z_1+(-z_2),\,\text{unde }N'(-z_2)\text{ este simetricul lui N față de O} \\ &\overrightarrow{OM}+\overrightarrow{ON'}=\overrightarrow{OQ}=\overrightarrow{NM}\text{ deoarece OQMN paralelogram} \\ &\Longrightarrow MN=OQ=|z_Q|\end{aligned}$
 $\geq$ Distanța dintre două puncte în plan este modulul diferenței afixelor lor: $\large MN=|z_M-z_N|$
 4) afixul punctului care împarte un segment într-un raport dat: $\large\begin{aligned} &M\in(AB)\text{ astfel încât }\frac{MA}{MB}=k>0 \\ &\text{ raportul în care punctul M împarte segmentul [AB]} \\ &\overrightarrow{OM}=\frac{1}{k+1}\cdot\overrightarrow{OA}+\frac{k}{k+1}\cdot\overrightarrow{OB}\,\,\,\text{ vectori de poziție} \\ &A\longrightarrow z_A,\,B\longrightarrow z_B,\,M\longrightarrow z_M \\ &z_M=\frac{1}{k+1}\cdot z_A+\frac{k}{k+1}\cdot z_B \\ &\text{ afixul punctului care împarte segmentul [AB] în raportul k}\end{aligned}$
 
 $\geq$ Cazuri particulare:
-1)  afixul mijlocului unui segment: <br>$\large\begin{aligned} &M\in(AB)\text{ astfel încât }AM=MB\implies k=\frac{MA}{MB}=1 \\ &z_M=\frac{1}{1+1}\cdot z_A+\frac{1}{1+1}\cdot z_B \\ &z_M\frac{z_A+z_B}{2}\,\,\,\text{ afixul mijlocului segmentului [AB]}\end{aligned}$
-2) condiția ca un patrulater să fie paralelogram: <br>$\large\begin{aligned} &\text{P mijlocul lui (AC)}\implies z_P=\frac{z_A+z_C}{2} \\ &\text{P mijlocul lui (BD)}\implies z_P=\frac{z_B+z_D}{2} \\ &\text{ABCD paralelogram}\Longleftrightarrow z_A+z_C=z_B+z_D\end{aligned}$
-3) afixul centrului de greutate al unui triunghi: <br>$\large\begin{aligned} &G\longrightarrow\text{centrul de greutate al }\triangle ABC \\ &\frac{GA}{GA'}=2=k\end{aligned}$<br>$\large\left.\begin{aligned} &\implies z_G=\frac{1}{2+1}\cdot z_A+\frac{2}{2+1}\cdot z_A' \\ &A'\text{ mijlocul lui (BC)}\implies z_A'=\frac{z_B+z_C}{2}\end{aligned}\right\}$<br>$\large\begin{aligned} &\implies z_G=\frac13z_A+\frac23\cdot\frac{z_B+z_C}{2} \\ &z_G=\frac{z_A+z_B+z_C}{3}\,\,\,\text{ afixul centrului de greutate al }\triangle ABC\end{aligned}$<br><br><br>
+1)  afixul mijlocului unui segment: <br>$\large\begin{aligned} &M\in(AB)\text{ astfel încât }AM=MB\Longrightarrow k=\frac{MA}{MB}=1 \\ &z_M=\frac{1}{1+1}\cdot z_A+\frac{1}{1+1}\cdot z_B \\ &z_M\frac{z_A+z_B}{2}\,\,\,\text{ afixul mijlocului segmentului [AB]}\end{aligned}$
+2) condiția ca un patrulater să fie paralelogram: <br>$\large\begin{aligned} &\text{P mijlocul lui (AC)}\Longrightarrow z_P=\frac{z_A+z_C}{2} \\ &\text{P mijlocul lui (BD)}\Longrightarrow z_P=\frac{z_B+z_D}{2} \\ &\text{ABCD paralelogram}\Longleftrightarrow z_A+z_C=z_B+z_D\end{aligned}$
+3) afixul centrului de greutate al unui triunghi: <br>$\large\begin{aligned} &G\longrightarrow\text{centrul de greutate al }\triangle ABC \\ &\frac{GA}{GA'}=2=k\end{aligned}$<br>$\large\left.\begin{aligned} &\Longrightarrow z_G=\frac{1}{2+1}\cdot z_A+\frac{2}{2+1}\cdot z_A' \\ &A'\text{ mijlocul lui (BC)}\Longrightarrow z_A'=\frac{z_B+z_C}{2}\end{aligned}\right\}$<br>$\large\begin{aligned} &\Longrightarrow z_G=\frac13z_A+\frac23\cdot\frac{z_B+z_C}{2} \\ &z_G=\frac{z_A+z_B+z_C}{3}\,\,\,\text{ afixul centrului de greutate al }\triangle ABC\end{aligned}$<br><br><br>
 4) condiția de paralelism a două drepte:<br>$\large AB\parallel CD\Longleftrightarrow{\LARGE\frac{z_B-z_A}{z_D-z_C}}\in\mathbb{R}^*$
 5) condiția de coliniaritatea trei puncte:<br>$\large\text{A, B, C coliniare}\Longleftrightarrow{\LARGE\frac{z_B-z_A}{z_C-z_A}}\in\mathbb{R}^*$
 6) condiția de perpendicularitate a două drepte:<br>$\large AB\perp AC\Longleftrightarrow{\LARGE\frac{z_B-z_A}{z_C-z_A}}\in i\mathbb{R}^*$
@@ -625,15 +625,15 @@ $\geq$ Cazuri particulare:
 $\geq$ Numărul complex $\large z$ cu forma algebrică $\large a+bi$ are și o *formă trigonometrică*: <br>$\large z=r(\cos t+i\sin t),$ unde $\large r=|z|=\sqrt{a^2+b^2}$ reprezintă modulul numărului complex $\large z$ cu proprietățile $\large r\in\mathbb{R},\,r\geq0$ și $\large t\in[0,\,2\pi),\,t=\text{arg}(z)$ reprezintă *argumentul redus al lui* $\large z$ și are proprietatea $\large\tan t={\LARGE\frac ba}$.
 $\geq$ Funcția arctangentă: $\large\arctan x=y\Longleftrightarrow x=\tan y,\,x\in\mathbb{R},\,y\in\left({\LARGE-\frac\pi2,\,\frac\pi2}\right)$.<br>$\large\arctan(-x)=-\arctan x$. $\large t=\arctan{\LARGE\frac ba}+k\pi,$ unde:<br>$\large\begin{aligned} &k=0,\text{ dacă }M(z)\in\text{CI} \\ &k=1,\text{ dacă }M(z)\in\text{CII sau CIII} \\ &k=2,\text{ dacă }M(z)\in\text{CIV}\end{aligned}$
 $\geq$ Cazuri particulare:
-1) $\large\begin{aligned}[t] &z=a,\,a\in\mathbb{R},\,a>0 \\ &\angle(Ox,OM)=0\implies z=r(\cos0+i\sin0)\end{aligned}$
-2) $\large\begin{aligned}[t] &z=a,\,a\in\mathbb{R},\,a<0 \\ &\angle(Ox,OM)=\pi\implies z=r(\cos\pi+i\sin\pi)\end{aligned}$
-3) $\large\begin{aligned}[t] &z=bi,\,b\in\mathbb{R},\,b>0 \\ &\angle(Ox,OM)=\frac\pi2\implies z=r\bigl(\cos\frac\pi2+i\sin\frac\pi2\bigr)\end{aligned}$
-4) $\large\begin{aligned}[t] &z=bi,\,b\in\mathbb{R},\,b<0 \\ &\angle(Ox,OM)=\frac{3\pi}2\implies z=r\bigl(\cos\frac{3\pi}2+i\sin\frac{3\pi}2\bigr)\end{aligned}$
+1) $\large\begin{aligned}[t] &z=a,\,a\in\mathbb{R},\,a>0 \\ &\angle(Ox,OM)=0\Longrightarrow z=r(\cos0+i\sin0)\end{aligned}$
+2) $\large\begin{aligned}[t] &z=a,\,a\in\mathbb{R},\,a<0 \\ &\angle(Ox,OM)=\pi\Longrightarrow z=r(\cos\pi+i\sin\pi)\end{aligned}$
+3) $\large\begin{aligned}[t] &z=bi,\,b\in\mathbb{R},\,b>0 \\ &\angle(Ox,OM)=\frac\pi2\Longrightarrow z=r\bigl(\cos\frac\pi2+i\sin\frac\pi2\bigr)\end{aligned}$
+4) $\large\begin{aligned}[t] &z=bi,\,b\in\mathbb{R},\,b<0 \\ &\angle(Ox,OM)=\frac{3\pi}2\Longrightarrow z=r\bigl(\cos\frac{3\pi}2+i\sin\frac{3\pi}2\bigr)\end{aligned}$
 5) $\large\begin{aligned}[t] &z=0 \\ &z=0 \\ &z=0(\cos t+i\sin t ),\text{ t nedefinit}\end{aligned}$
 
 **OPERAȚII CU NUMERE COMPLEXE ÎN FORMĂ TRIGONOMETRICĂ**
 1) înmulțirea:<br>$\large\begin{aligned} &z_1=r_1(\cos t_1+i\sin t_1) \\ &z_2=r_2(\cos t_2+i\sin t_2) \\ &z_1z_2=r_1r_2\bigl[\cos(t_1+t_2)+i\sin(t_1+t_2)\bigr] \\ &|z_1\cdot z_2|=|z_1|\cdot|z_2|=r_1r_2 \\ &\text{Arg}(z_1z_2)=\left\{\text{arg}(z_1)+\text{arg}(z_2)+2k\pi\,\middle|\,k\in\mathbb{Z}\right\} \\ &\text{ un argument al produsului este suma argumentelor}\end{aligned}$<br>Generalizare: <br>$\large\begin{aligned} &z_k=r_k(\cos t_k+i\sin t_k),\,k=\overline{1,n} \\ &z_1z_2\cdot...\cdot z_n=r_1r_2\cdot...\cdot r_n\left[\cos(t_1+t_2+...+t_n)+i\sin(t_1+t_2+...+t_n)\right]\end{aligned}$<br>Caz particular:<br>$\large\begin{aligned} &z_1=z_2=...=z_n=r(\cos t+i\sin t) \\ &z^n=r^n\bigl[\cos(nt)+i\sin(nt)\bigr],\,n\in\mathbb{N}^* \\ &|z^n|=r^n=|z|^n \\ &\text{Arg}(z^n)\begin{aligned}[t] &=\left\{nt+2k\pi\,\middle|\,k\in\mathbb{Z}\right\} \\ &=\left\{n\text{arg}(z)+2k\pi\,\middle|\,k\in\mathbb{Z}\right\}\end{aligned}\\ &\text{ un argument al puterii este egal cu produsul lui }n\text{ cu argumentul lui }z\end{aligned}$
-$\geq$ ***Observații:*** $\large\begin{aligned}[t] &z^n=r^n(\cos nt+i\sin nt) \\ &z=r(\cos t+i\sin t) \\ &\text{dacă }r=1\implies(\cos t+i\sin t)^n=\cos nt+i\sin nt\,\,\,\text{ regula lui Moivre}\end{aligned}$
+$\geq$ ***Observații:*** $\large\begin{aligned}[t] &z^n=r^n(\cos nt+i\sin nt) \\ &z=r(\cos t+i\sin t) \\ &\text{dacă }r=1\Longrightarrow(\cos t+i\sin t)^n=\cos nt+i\sin nt\,\,\,\text{ regula lui Moivre}\end{aligned}$
 <br>
 2) împărțirea:$\large\begin{aligned} &z_1=r_1(\cos t_1+i\sin t_1) \\ &z_2=r_2(\cos t_2+i\sin t_2) \\ &\frac{z_1}{z_2}=\frac{r_1}{r_2}\bigl[\cos(t_1-t_2)+i\sin(t_1-t_2)\bigr] \\ &\left|\frac{z_1}{z_2}\right|=\frac{r_1}{r_2}=\frac{|z_1|}{|z_2|} \\ &\operatorname{Arg}\left(\frac{z_1}{z_2}\right)=\left\{\arg z_1-\arg z_2+2k\pi \,\middle|\, k\in\mathbb{Z}\right\}\,\,\,\text{ un argument al câtului este diferența argumentelor reduse} \\ &\frac{1}{z}=\frac{1}{r}\biggl(\cos(-t)+i\sin(-t)\biggr)\end{aligned}$
 
@@ -649,8 +649,8 @@ $\geq$ O ecuație de forma $\large Z^n=z_0$, unde $\large z_0\in\mathbb{C}$ și 
 **FUNCȚII INJECTIVE**
 $\geq$ O funcție $\large f$ este *convexă* pe intervalul $\large I$ dacă și numai dacă $\large\forall x_1,x_2\in I,\,\forall t\in\bigl[0,1\bigr]$ avem    $\large f\bigl((1-t)x_1+tx_2\bigr)\leq(1-t)f(x_1)+tf(x_2)$.
 $\geq$ O funcție $\large f$ este *concavă* pe intervalul $\large I$ dacă și numai dacă $\large\forall x_1,x_2\in I,\,\forall t\in\bigl[0,1\bigr]$ avem    $\large f\bigl((1-t)x_1+tx_2\bigr)\geq(1-t)f(x_1)+tf(x_2)$.
-$\geq$ Spunem că o funcție $\large f:A\rightarrow B$ este o funcție *injectivă* sau o *injecție* dacă orice două elemente diferite din domeniu au imagini diferite: $\large f\text{ funcție injectivă}\Longleftrightarrow\forall x_1,x_2\in A,\,x_1\neq x_2\implies f(x_1)\neq f(x_2)$. Alternativ, $\large f\text{ funcție injectivă}\Longleftrightarrow\forall x_1,x_2\in A,\text{ dacă }f(x_1)=f(x_2)\underset{?}\implies\\ x_1=x_2$. 
-$\geq$ *Teoremă:* orice funcție strict monotonă este injectivă. ***Demonstrație:*** $\large\begin{aligned} &f\text{ strict monotonă}\implies f\text{ strict crescătoare sau strict descrescătoare} \\ &f:A\rightarrow B,\,\,A,B\subset\mathbb{R} \\ &\text{fie }x_1,x_2\in A,\,x_1\neq x_2\implies x_1<x_2\text{ sau }x_1>x_2 \\ &x_1<x_2\begin{cases}\text{strict crescătoare: }f(x_1)<f(x_2) \\ \text{strict descrescătoare: }f(x_1)>f(x_2)\end{cases} \\ &x_1>x_2\begin{cases}\text{strict crescătoare: }f(x_1)>f(x_2) \\ \text{strict descrescătoare: }f(x_1)<f(x_2)\end{cases} \\ &\implies f(x_1)\neq f(x_2),\text{ f injectivă}\end{aligned}$ 
+$\geq$ Spunem că o funcție $\large f:A\rightarrow B$ este o funcție *injectivă* sau o *injecție* dacă orice două elemente diferite din domeniu au imagini diferite: $\large f\text{ funcție injectivă}\Longleftrightarrow\forall x_1,x_2\in A,\,x_1\neq x_2\Longrightarrow f(x_1)\neq f(x_2)$. Alternativ, $\large f\text{ funcție injectivă}\Longleftrightarrow\forall x_1,x_2\in A,\text{ dacă }f(x_1)=f(x_2)\underset{?}\Longrightarrow\\ x_1=x_2$. 
+$\geq$ *Teoremă:* orice funcție strict monotonă este injectivă. ***Demonstrație:*** $\large\begin{aligned} &f\text{ strict monotonă}\Longrightarrow f\text{ strict crescătoare sau strict descrescătoare} \\ &f:A\rightarrow B,\,\,A,B\subset\mathbb{R} \\ &\text{fie }x_1,x_2\in A,\,x_1\neq x_2\Longrightarrow x_1<x_2\text{ sau }x_1>x_2 \\ &x_1<x_2\begin{cases}\text{strict crescătoare: }f(x_1)<f(x_2) \\ \text{strict descrescătoare: }f(x_1)>f(x_2)\end{cases} \\ &x_1>x_2\begin{cases}\text{strict crescătoare: }f(x_1)>f(x_2) \\ \text{strict descrescătoare: }f(x_1)<f(x_2)\end{cases} \\ &\Longrightarrow f(x_1)\neq f(x_2),\text{ f injectivă}\end{aligned}$ 
 $\geq$ Dacă orice dreaptă paralelă cu axa $\large Ox$ dusă prin punctele codomeniului intersectează graficul funcției în ***cel mult*** un punct atunci ***funcția este injectivă.*** Dacă există o paralelă la axa $\large Ox$ care intersectează $\large G_f$ în două sau mai multe puncte atunci funcția nu este injectivă.
 
 **FUNCȚII SURJECTIVE**
@@ -663,4 +663,4 @@ $\geq$ Dacă orice dreaptă $\large d\parallel Ox$ intersectează $\large G_f$ �
 
 **FUNCȚII INVERSABILE**
 $\geq$ Avem funcțille identice $\large1_A:A\rightarrow A,\,1_A(x)=x,\,\forall x\in A$ și $\large1_B:B\rightarrow B,\,1_B(x)=x,\,\forall x\in B$ cu proprietatea că oricare ar fi funcția $\large f:A\rightarrow B$, $\large f\circ1_A=f$ și $\large1_B\circ f=f$. Spunem că o funcție $\large f:A\rightarrow B$ este *inversabilă* dacă există o funcție $\large g:B\rightarrow A$ cu proprietățile $\large f\circ g=1_B$ și $\large g\circ f=1_A\Longleftrightarrow f\circ g(x)=1_B(x)\Longleftrightarrow f(g(x))=x\,\,\,\forall x\in B,\,g(f(x))=x\,\,\,\forall x\in A$. ***Observație:*** dacă există, funcția $\large g$ din definiție este unică și se numește *inversa* funcției $\large f:\,g=f^{-1}$: $\large\begin{aligned} &f\text{ inversabilă}\Longleftrightarrow\text{are inversă} \\ &f:A\rightarrow B\Longleftrightarrow f^{-1}:B\rightarrow A \\ &f\circ f^{-1}=1_B\Longleftrightarrow f(f^{-1}(x))=x\,\,\,\forall x\in B \\ &f^{-1}\circ f=1_A\Longleftrightarrow f^{-1}(f(x))=x\,\,\,\forall x\in A\end{aligned}$
-$\geq$ *Teoremă:* o funcție $\large f:A\rightarrow B$ este inversabilă dacă și numai dacă este bijectivă. ***Demonstrație:*** $\large\begin{aligned} &\Longrightarrow: \\ &f\text{ inversabilă}\implies\exists f^{-1}:B\rightarrow A\text{ astfel încât }f(f^{-1}(x))=x\,\,\,\forall x\in B,\,f^{-1}(f(x))=x\,\,\,\forall x\in A \\ &f\text{ injectivă}\Longleftrightarrow\forall x_1,x_2\in A,\,f(x_1)=f(x_2)\implies x_1=x_2? \\ &\text{fie }x_1,x_2\in A,\,f(x_1)=f(x_2) \\ &\implies f^{-1}(f(x_1))=f^{-1}(f(x)) \\ &x_1=x_2\implies f\text{ injectivă }(1) \\ &f\text{ surjectivă }\Longleftrightarrow\forall y\in B\,\,\,\exists x\in A\text{ astfel încât }f(x)=y? \\ &y\in B\implies\begin{aligned}[t] &f^{-1}(y)=x\in A \\ &f(x)=f(f^{-1}(y))=y \\ &\implies f\text{ surjectivă }(2)\end{aligned} \\ &\text{din }(1)\text{ și }(2)\implies f\text{ bijectivă} \\ &\Longleftarrow: \\ &f\text{ bijectivă }\implies\forall y\in B\text{ ecuația }f(x)=y\text{ are o singură soluție} \\ &\exists x\in A\text{ unic astfel încât }f(x)=y \\ &f^{-1}B\rightarrow A\,\,\,\forall y\in B,\,f^{-1}(y)=x\text{ cu proprietatea }f(x)=y \\ &f(f^{-1}(y))=f(x)=y\,\,\,\forall y\in B \\ &f^{-1}(f(x))=f^{-1}(y)=x\,\,\,\forall x\in A \\ &f^{-1}\text{ inversa lui }f\end{aligned}$
+$\geq$ *Teoremă:* o funcție $\large f:A\rightarrow B$ este inversabilă dacă și numai dacă este bijectivă. ***Demonstrație:*** $\large\begin{aligned} &\Longrightarrow: \\ &f\text{ inversabilă}\Longrightarrow\exists f^{-1}:B\rightarrow A\text{ astfel încât }f(f^{-1}(x))=x\,\,\,\forall x\in B,\,f^{-1}(f(x))=x\,\,\,\forall x\in A \\ &f\text{ injectivă}\Longleftrightarrow\forall x_1,x_2\in A,\,f(x_1)=f(x_2)\Longrightarrow x_1=x_2? \\ &\text{fie }x_1,x_2\in A,\,f(x_1)=f(x_2) \\ &\Longrightarrow f^{-1}(f(x_1))=f^{-1}(f(x)) \\ &x_1=x_2\Longrightarrow f\text{ injectivă }(1) \\ &f\text{ surjectivă }\Longleftrightarrow\forall y\in B\,\,\,\exists x\in A\text{ astfel încât }f(x)=y? \\ &y\in B\Longrightarrow\begin{aligned}[t] &f^{-1}(y)=x\in A \\ &f(x)=f(f^{-1}(y))=y \\ &\Longrightarrow f\text{ surjectivă }(2)\end{aligned} \\ &\text{din }(1)\text{ și }(2)\Longrightarrow f\text{ bijectivă} \\ &\Longleftarrow: \\ &f\text{ bijectivă }\Longrightarrow\forall y\in B\text{ ecuația }f(x)=y\text{ are o singură soluție} \\ &\exists x\in A\text{ unic astfel încât }f(x)=y \\ &f^{-1}B\rightarrow A\,\,\,\forall y\in B,\,f^{-1}(y)=x\text{ cu proprietatea }f(x)=y \\ &f(f^{-1}(y))=f(x)=y\,\,\,\forall y\in B \\ &f^{-1}(f(x))=f^{-1}(y)=x\,\,\,\forall x\in A \\ &f^{-1}\text{ inversa lui }f\end{aligned}$
